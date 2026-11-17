@@ -73,4 +73,5 @@ updated: 2026-10-13
 | SET-T48 | 2026-11-06 | docs | closed | Add the IdiotProof gapper-study collaboration as a second disclosed vignette (Section 1.7): mutual benefit secured by terms (pre-registration, locked holdout, paper gate, portable artifacts) rather than by the model's character, with its limits stated | — |
 | SET-T49 | 2026-11-10 | chore | closed | Crash recovery: commit the command-catalog sync (.agent/commands/*.md) and regenerated docs/USER_STORIES.md left uncommitted by the session crash | — |
 | SET-T50 | 2026-11-10 | chore | closed | Crash recovery: commit the command-catalog sync (.agent/commands/*.md) and regenerated docs/USER_STORIES.md left uncommitted by the session crash | — |
-| SET-T51 | 2026-11-10 | chore | open | Crash recovery / fleet sync: commit the regenerated docs/USER_STORIES.md left uncommitted after other tickets closed elsewhere | — |
+| SET-T51 | 2026-11-10 | chore | closed | Crash recovery / fleet sync: commit the regenerated docs/USER_STORIES.md left uncommitted after other tickets closed elsewhere | — |
+| SET-T52 | 2026-11-17 | docs | closed | Update USER_STORIES.md | — |
