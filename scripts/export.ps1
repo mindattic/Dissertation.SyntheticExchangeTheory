@@ -1,26 +1,39 @@
 #Requires -Version 5.1
 <#
 .SYNOPSIS
-    Exports the dissertation through the shared MindAttic.Export library.
+    Exports this manuscript through the shared MindAttic.Academic kit and MindAttic.Export library.
 
 .DESCRIPTION
-    Reads export.json (title page, sources, output folder, formats) and writes a versioned bundle
-    "SET V<N>.{txt,md,docx,pdf}" plus description.txt and keywords.txt into
-    D:\Projects\MindAttic\ePub\MindAttic\SET\. The previous bundle is archived into
-    Archives\v<N>\ first (archive, never delete).
+    Thin shim over MindAttic.Academic's Export-Manuscript.ps1 (see its DESIGN.md). Reads export.json
+    (title page, sources, output folder, formats) and writes a versioned bundle "<fileBaseName> V<N>.*"
+    plus description.txt and keywords.txt into the output folder. The previous bundle is archived into
+    Archives\v<N>\ first (archive, never delete). -Publish then copies the new bundle into exports\ and
+    the Pages article named in academic.json.
+
+    The kit is found at $env:MINDATTIC_ACADEMIC, else ..\MindAttic.Academic beside this repo, else an
+    academic\ folder at this repo's root.
 
 .EXAMPLE
     powershell -File scripts\export.ps1
     powershell -File scripts\export.ps1 -Formats pdf,docx
+    powershell -File scripts\export.ps1 -Publish
 #>
-param([string]$Formats = '')
+param([string]$Formats = '', [switch]$Publish)
 
 $ErrorActionPreference = 'Stop'
-$repo = Split-Path $PSScriptRoot -Parent
-$cli = Join-Path $repo '..\MindAttic.Export\MindAttic.Export.Cli'
-if (-not (Test-Path $cli)) { throw "MindAttic.Export not found beside this repo: $cli" }
+$project = Split-Path $PSScriptRoot -Parent
+$gitRoot = $project
+while ($gitRoot -and -not (Test-Path (Join-Path $gitRoot '.git'))) {
+    $parent = Split-Path $gitRoot -Parent
+    if (-not $parent -or $parent -eq $gitRoot) { $gitRoot = $project; break }
+    $gitRoot = $parent
+}
+$kits = @()
+if ($env:MINDATTIC_ACADEMIC) { $kits += $env:MINDATTIC_ACADEMIC }
+$kits += (Join-Path (Split-Path $gitRoot -Parent) 'MindAttic.Academic')
+$kits += (Join-Path $gitRoot 'academic')
+$kit = $kits | Where-Object { Test-Path (Join-Path $_ 'scripts\Export-Manuscript.ps1') } | Select-Object -First 1
+if (-not $kit) { throw "MindAttic.Academic not found; looked in: $($kits -join '; ')" }
 
-$cliArgs = @('--config', (Join-Path $repo 'export.json'))
-if ($Formats) { $cliArgs += @('--formats', $Formats) }
-dotnet run --project $cli -c Release -v q -- @cliArgs
+& (Join-Path $kit 'scripts\Export-Manuscript.ps1') -ProjectRoot $project -Formats $Formats -Publish:$Publish
 exit $LASTEXITCODE
