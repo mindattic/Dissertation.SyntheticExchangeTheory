@@ -22,7 +22,7 @@
 <line x1="143.5" y1="206.67" x2="169.75" y2="181.67" stroke="#2b5d8c" stroke-width="1" stroke-linecap="butt" stroke-dasharray="2 2"/>
 <circle cx="169.75" cy="181.67" r="3.2" fill="#2b5d8c" stroke="#ffffff" stroke-width="1"/>
 <line x1="169.75" y1="181.67" x2="169.75" y2="240" stroke="#2b5d8c" stroke-width="0.8" stroke-linecap="butt" stroke-dasharray="1 2"/>
-<text x="129" y="253" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" text-anchor="middle" fill="#8c8c8c" dominant-baseline="auto"><tspan font-style="italic">u</tspan><tspan font-style="italic" baseline-shift="sub" font-size="9.07">h</tspan>*</text>
+<text x="146.5" y="253" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" text-anchor="middle" fill="#8c8c8c" dominant-baseline="auto"><tspan font-style="italic">u</tspan><tspan font-style="italic" baseline-shift="sub" font-size="9.07">h</tspan>*</text>
 <text x="172.75" y="253" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="12.6" text-anchor="middle" fill="#2b5d8c" dominant-baseline="auto"><tspan font-style="italic">u</tspan><tspan font-style="italic" baseline-shift="sub" font-size="9.07">h</tspan>*′</text>
 <line x1="96.25" y1="207.67" x2="138.25" y2="207.67" stroke="#2b5d8c" stroke-width="1.2" stroke-linecap="butt" marker-end="url(#arrow-accent)"/>
 <text x="117.25" y="230.67" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="11.9" text-anchor="middle" font-weight="normal" font-style="italic" fill="#2b5d8c" dominant-baseline="auto">floor raises d</text>

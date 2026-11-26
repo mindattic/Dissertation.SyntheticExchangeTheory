@@ -192,7 +192,7 @@ def fig03():
         ax.svg.line(ax.X(dh), ax.Y(ds), ax.X(uh), ax.Y(us), stroke=col, width=1.0, dash="2 2")
         ax.point(uh, us, fill=col)
         ax.svg.line(ax.X(uh), ax.Y(us), ax.X(uh), ax.Y(0), stroke=col, width=0.8, dash="1 2")
-    ax.svg.rich(ax.X(4) + 3, ax.Y(0) + 13, [("u", "i"), ("h", "isub"), ("*", "")], size=9, anchor="middle", fill=MID)
+    ax.svg.rich(ax.X(5) + 3, ax.Y(0) + 13, [("u", "i"), ("h", "isub"), ("*", "")], size=9, anchor="middle", fill=MID)
     ax.svg.rich(ax.X(6.5) + 3, ax.Y(0) + 13, [("u", "i"), ("h", "isub"), ("*′", "")], size=9, anchor="middle", fill=ACCENT)
     s.arrow(ax.X(2.3), ax.Y(2.0) + 1, ax.X(4.7), ax.Y(2.0) + 1, stroke=ACCENT, width=1.2, head="arrow-accent")
     s.text(ax.X(3.5), ax.Y(2.0) + 24, "floor raises d", size=8.5, anchor="middle", fill=ACCENT, style="italic")
