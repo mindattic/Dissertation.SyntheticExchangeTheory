@@ -48,8 +48,8 @@ Every source cited was located, and each was checked against the claim it suppor
 8. The Informational Shadow of a Flow and the Level at Which Consent Must Be Given
 9. The Scope of the Theory's Claims: Where the Necessary Condition Holds and Where the Sufficiency Conjecture Is Offered
 10. Five Prototypes of Exchange Regime by Clause Pattern
-11. Capacity, Unit and Claim: How the Compute Dividend Is Issued, Redeemed and Retired
-12. A Fixed Quantity of Compute Loses Real Value as Compute Grows Abundant; a Share Tracks the Real Purchasing Power of All Compute
+11. A Fixed Quantity of Compute Loses Real Value as Compute Grows Abundant; a Share Tracks the Real Purchasing Power of All Compute
+12. Capacity, Unit and Claim: How the Compute Dividend Is Issued, Redeemed and Retired
 13. The Survival Share Is a Percentage With a Binding Physical Minimum
 14. Idle Balances Compound Under Interest and Converge Under Demurrage
 15. Under Information-Gain Pricing the Price of Each Further Similar Datum Falls
