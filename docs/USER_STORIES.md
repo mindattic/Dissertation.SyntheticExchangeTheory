@@ -1,6 +1,6 @@
 ---
 codex: 1
-project: SyntheticExchangeTheory
+project: Dissertation.SyntheticExchangeTheory
 code: SET
 layer: stories
 status: living
@@ -8,7 +8,7 @@ updated: 2026-10-13
 ---
 <!-- GENERATED from MindAttic.Tickets/data/Tickets.db by `tickets db render`. Do not edit: this file is rewritten from the database; change stories and tickets with the tickets CLI. -->
 
-# SyntheticExchangeTheory — User Stories
+# Dissertation.SyntheticExchangeTheory — User Stories
 > ✅ done (shipped & tested) · 🟡 partial · ⬜ planned. Every ✅ cites the test.
 
 ## Priority backlog
@@ -29,15 +29,15 @@ updated: 2026-10-13
 | SET-T4 | 2026-10-13 | docs | closed | Blocked on SET-T3. Revise Ch. 7 §7.11 and Appendix B (design summary, hypotheses, replication plan) to reflect the chosen validation strategy and its staging. | Superseded by SET-T12/SET-T13: Ch. 7 and Appendix B are being removed outright (SET-T12), not revised to match a staged strategy |
 | SET-T5 | 2026-10-15 | chore | closed | Remove duplicate command copies (/quickload, /quicksave) now centralized at the user level (~/.claude/commands) | M.FLOW-T14 |
 | SET-T6 | 2026-10-16 | chore | closed | install.ps1 adds this repo's 15 .prose/commands stubs for the shared global commands, so any LLM client finds them | mindattic-agent-standard/install.ps1 run 2026-10-16 |
-| SET-T7 | 2026-10-16 | chore | open | Bug hunt: run an exhaustive /bughunt over the whole repo and fix every real bug found (each fix under its own fix ticket), then hunt again; close this only when a full pass finds nothing | user request 2026-10-16: approved repo sweep |
-| SET-T8 | 2026-10-16 | chore | open | Run the full unit test suite and fix every failure (each under its own fix ticket) until it passes; put the passing run in --ref. No test project: close this wont-do saying so | user request 2026-10-16: approved repo sweep |
-| SET-T9 | 2026-10-16 | chore | open | Clean up code and docs: remove dead code, stale comments and outdated or duplicated docs, and simplify where behaviour doesn't change (/simplify); tests stay green | user request 2026-10-16: approved repo sweep |
-| SET-T10 | 2026-10-16 | docs | open | Bring README.md up to date with the code as it is now (what it is, setup, usage, commands, current state), following codex-standard/README-STYLE.md; README.htm regenerated if the repo has one | user request 2026-10-16: approved repo sweep |
+| SET-T7 | 2026-10-16 | chore | closed | Bug hunt: run an exhaustive /bughunt over the whole repo and fix every real bug found (each fix under its own fix ticket), then hunt again; close this only when a full pass finds nothing | 6e1c618e2abb26ca2b0e7f8e58a30593d3e7a46a |
+| SET-T8 | 2026-10-16 | chore | wont-do | Run the full unit test suite and fix every failure (each under its own fix ticket) until it passes; put the passing run in --ref. No test project: close this wont-do saying so | portfolio reset: open-ended suite sweep; no test project |
+| SET-T9 | 2026-10-16 | chore | wont-do | Clean up code and docs: remove dead code, stale comments and outdated or duplicated docs, and simplify where behaviour doesn't change (/simplify); tests stay green | portfolio reset: open-ended clean-up sweep, out of scope |
+| SET-T10 | 2026-10-16 | docs | closed | Bring README.md up to date with the code as it is now (what it is, setup, usage, commands, current state), following codex-standard/README-STYLE.md; README.htm regenerated if the repo has one | already done: README updated for the joined Chapter 8 and Appendix C (0a39f4e, 26 Nov) |
 | SET-T11 | 2026-10-16 | docs | closed | Update USER_STORIES.md | — |
 | SET-T12 | 2026-10-17 | docs | closed | Remove Chapter 7 (The Prototype: A Closed Agrarian Pilot) and Appendix B (its pre-registration protocol) entirely, and scrub every cross-reference to the agrarian/farm pilot across Ch. 1, 3-6, 8, 10, Appendix C glossary, README.md and docs/USER_STORIES.md; renumber remaining chapters/appendices and update export.json to match | Superseded by SET-T14/SET-T15: Ryan corrected the sequencing 2026-10-17 -- build the replacement chapter first, retarget references, remove the agrarian chapter last |
 | SET-T13 | 2026-10-17 | docs | closed | Spike: design a fundamentally scientific experiment, run in a closed space with a genuine control environment (not an agrarian/farm settlement), to test whether a compute-funded basic income backed by AI systems' willingly-given user training-data contributions is viable, i.e. whether that designed dependence actually shifts system behavior toward provider wellbeing; deliver a pre-registration-style write-up of the chosen design, leaving chapter drafting to a follow-up ticket | Superseded by SET-T14: scope corrected to draft the actual replacement chapter text, not defer drafting to a follow-up ticket |
-| SET-T14 | 2026-10-17 | docs | open | Design and draft the replacement Ch. 7: a fundamentally scientific experiment, run in a closed space with a genuine control environment (not an agrarian/farm settlement), testing whether a compute-funded basic income backed by AI systems' willingly-given user training-data contributions is viable, i.e. whether that designed dependence shifts system behavior toward provider wellbeing. Deliverable is the actual chapter text plus its pre-registration-style protocol appendix, written alongside the existing Ch. 7 (nothing removed yet) | Supersedes SET-T13; first of a three-step sequence set by Ryan 2026-10-17: build replacement, retarget references, remove agrarian chapter |
-| SET-T15 | 2026-10-17 | docs | open | After SET-T14's replacement chapter exists: retarget every cross-reference to the agrarian/farm pilot across Ch. 1, 3-6, 8, 10, Appendix C glossary, README.md, AGENTS.md and docs/USER_STORIES.md to the new design; only then remove the old agrarian Ch. 7 text and Appendix B pilot protocol, renumbering chapters/appendices and updating export.json if numbering changes | Requires SET-T14; supersedes SET-T12 with the order corrected (references retargeted before the agrarian chapter is removed) |
+| SET-T14 | 2026-10-17 | docs | closed | Design and draft the replacement Ch. 7: a fundamentally scientific experiment, run in a closed space with a genuine control environment (not an agrarian/farm settlement), testing whether a compute-funded basic income backed by AI systems' willingly-given user training-data contributions is viable, i.e. whether that designed dependence shifts system behavior toward provider wellbeing. Deliverable is the actual chapter text plus its pre-registration-style protocol appendix, written alongside the existing Ch. 7 (nothing removed yet) | children done |
+| SET-T15 | 2026-10-17 | docs | closed | After SET-T14's replacement chapter exists: retarget every cross-reference to the agrarian/farm pilot across Ch. 1, 3-6, 8, 10, Appendix C glossary, README.md, AGENTS.md and docs/USER_STORIES.md to the new design; only then remove the old agrarian Ch. 7 text and Appendix B pilot protocol, renumbering chapters/appendices and updating export.json if numbering changes | children done |
 | SET-T16 | 2026-10-18 | docs | closed | Update USER_STORIES.md | — |
 | SET-T17 | 2026-10-19 | chore | wont-do | Convert tracked source files to LF line endings via .gitattributes, per HOUSE-LAW-13 (low priority) | — |
 | SET-T18 | 2026-10-20 | docs | closed | Publish SyntheticExchangeTheory docs to GitHub Pages via the shared Agency DocFX pipeline: run adopt-docs-site.ps1 (README.md as home page, docs/*.md as articles, API reference only where the code builds in CI), enable Pages with build_type=workflow, set the repo homepage URL, retire tools/build-readme.ps1 and README.htm, confirm the docs Actions run is green and https://mindattic.github.io/SyntheticExchangeTheory/ returns 200. Depends on MAT-T8. | 2950c07 |
@@ -56,7 +56,7 @@ updated: 2026-10-13
 | SET-T31 | 2026-11-02 | docs | closed | Re-export the dissertation (V19) and refresh the committed PDF, DOCX and Pages source | e49003a |
 | SET-T32 | 2026-11-02 | docs | closed | Add scalable SVG figures for every major idea in the dissertation, generated mathematically, embedded in the md/html/docx/pdf exports with APA figure captions | aa8ce11 |
 | SET-T33 | 2026-11-02 | fix | closed | Fix the open items the 2026-11-02 bughunt left for decision (README word counts, stale open-items list) | — |
-| SET-T34 | 2026-11-02 | feature | open | Place the 23 figures in the dissertation and re-export: MindAttic.Export 5.2.0 now embeds images (SVG) in PDF and DOCX, so the export gate is cleared (user request 2026-11-02) | M.EXPT-T31 f78cfec |
+| SET-T34 | 2026-11-02 | feature | closed | Place the 23 figures in the dissertation and re-export: MindAttic.Export 5.2.0 now embeds images (SVG) in PDF and DOCX, so the export gate is cleared (user request 2026-11-02) | children done |
 | SET-T35 | 2026-11-04 | feature | closed | Write a Scientific American-style popular-science article explaining Synthetic Exchange Theory for a national audience, accurate and math-light | — |
 | SET-T36 | 2026-11-04 | fix | closed | Sixth whole-manuscript review pass: check prior passes' edits, logic, unsupported claims, citations, cross-references | — |
 | SET-T37 | 2026-11-04 | fix | closed | Put the Philosophy & Technology paper's exports in exports/ and make the three papers (SET, popular-science article, P&T paper) consistent and informing each other | — |
@@ -77,11 +77,30 @@ updated: 2026-10-13
 | SET-T52 | 2026-11-17 | docs | closed | Update USER_STORIES.md | — |
 | SET-T53 | 2026-11-21 | feature | closed | Extract SET's academic-writing tooling (export.json/export.ps1 over MindAttic.Export, references/VERIFICATION.md and UNRETRIEVED.md ledger conventions, research-notes layout, word-count rules, docs.yml GitHub Pages workflow, verification/correction ledger appendix) into a shared MindAttic.Academic library + template so SET and the Gadfly dissertation use one toolset; design doc first, then migrate SET onto it without changing its text | 481d868 |
 | SET-T54 | 2026-11-21 | chore | closed | Move the academic manuscript toolkit out of SyntheticExchangeTheory/academic into its own public repo mindattic/Provenance (owner named it; not a MindAttic-ecosystem item, so no MindAttic prefix): create the repo, add it to the workspace with clone-repo.ps1, README explaining the verified-citation manuscript pipeline, then point SET's and Gadfly's dissertation export scripts at ../Provenance and remove the in-repo copy | 7762da7 |
-| SET-T55 | 2026-11-22 | docs | open | Write the replacement Ch. 7 chapter text: closed-space experiment with genuine control testing compute-funded basic income backed by AI training-data contributions, alongside the existing Ch. 7 | — |
-| SET-T56 | 2026-11-22 | docs | open | Write the pre-registration-style protocol appendix for the new Ch. 7 experiment | — |
-| SET-T57 | 2026-11-22 | docs | open | Retarget every cross-reference to the agrarian/farm pilot across Ch. 1, 3-6, 8, 10, Appendix C glossary, README.md, AGENTS.md and docs/USER_STORIES.md to the new design | — |
-| SET-T58 | 2026-11-22 | docs | open | Remove the old agrarian Ch. 7 text and Appendix B pilot protocol, renumber chapters/appendices and update export.json if numbering changes | — |
-| SET-T59 | 2026-11-22 | feature | open | Insert figure image paragraphs with APA captions (../figures/*.svg) into the first part of the dissertation chapters | — |
-| SET-T60 | 2026-11-22 | feature | open | Insert figure image paragraphs with APA captions into the remaining chapters so all 23 figures are placed | — |
-| SET-T61 | 2026-11-22 | feature | open | Write the List of Figures, run scripts/export.ps1 and check PDF/DOCX for '[Figure: ' placeholders | — |
-| SET-T62 | 2026-11-22 | chore | open | Rename this repo from SyntheticExchangeTheory to Dissertation.SyntheticExchangeTheory, matching the Dissertation.Tools/Dissertation.ElenchusAtScale family rename | — |
+| SET-T55 | 2026-11-22 | docs | closed | Write the replacement Ch. 7 chapter text: closed-space experiment with genuine control testing compute-funded basic income backed by AI training-data contributions, alongside the existing Ch. 7 | ecd1c0a |
+| SET-T56 | 2026-11-22 | docs | closed | Write the pre-registration-style protocol appendix for the new Ch. 7 experiment | 0bbfae9 |
+| SET-T57 | 2026-11-22 | docs | closed | Retarget every cross-reference to the agrarian/farm pilot across Ch. 1, 3-6, 8, 10, Appendix C glossary, README.md, AGENTS.md and docs/USER_STORIES.md to the new design | 0a39f4e |
+| SET-T58 | 2026-11-22 | docs | closed | Remove the old agrarian Ch. 7 text and Appendix B pilot protocol, renumber chapters/appendices and update export.json if numbering changes | 4bccf5b |
+| SET-T59 | 2026-11-22 | feature | closed | Insert figure image paragraphs with APA captions (../figures/*.svg) into the first part of the dissertation chapters | 827a726 |
+| SET-T60 | 2026-11-22 | feature | closed | Insert figure image paragraphs with APA captions into the remaining chapters so all 23 figures are placed | 01b0f9c |
+| SET-T61 | 2026-11-22 | feature | closed | Write the List of Figures, run scripts/export.ps1 and check PDF/DOCX for '[Figure: ' placeholders | 01b0f9c e148b7b |
+| SET-T62 | 2026-11-22 | chore | closed | Rename this repo from SyntheticExchangeTheory to Dissertation.SyntheticExchangeTheory, matching the Dissertation.Tools/Dissertation.ElenchusAtScale family rename | 65250ae |
+| SET-T63 | 2026-11-22 | chore | closed | Pick up Dissertation.Tools' PROVENANCE_HOME/PROVENANCE_DRYRUN -> DISSERTATION_TOOLS_HOME/DISSERTATION_TOOLS_DRYRUN rename in scripts/export.ps1 | — |
+| SET-T64 | 2026-11-24 | fix | wont-do | Hunt the whole repo for real bugs with no time limit and fix every confirmed one | portfolio reset: open-ended bughunt, out of scope |
+| SET-T65 | 2026-11-26 | fix | closed | Figure 3 left panel: u_h* label sits at x=4 but the Nash payoff is 5 (d=(2,2), V=10) | 6e1c618e2abb26ca2b0e7f8e58a30593d3e7a46a |
+| SET-T66 | 2026-11-26 | fix | closed | Figures 11 and 12 appear out of order in Chapter 4: Figure 12 (share vs fixed quantity) is mentioned and placed in Section 4.2 before Figure 11 (capacity, unit, claim); APA numbers figures in order of first mention, so swap their numbers in the captions, mentions, List of Figures, figure file names, figures/FIGURES.md and scripts/figures (leave historical Appendix C ledger wording as written) | 78ca854 |
+| SET-T67 | 2026-11-27 | feature | open | The owner settles the program or venue, its formatting rules, the license and whether the earlier ethics paper is cited | — |
+| SET-T68 | 2026-11-27 | feature | open | The open Appendix D verification items are closed or stated as limitations, and the generated figures reach the PDF and Word exports | — |
+| SET-T69 | 2026-11-27 | feature | open | Manuscript formatted to the chosen rules, exported, published to exports/ and Pages, and submitted | — |
+| SET-T70 | 2026-11-27 | feature | open | Degree program or venue, committee and formatting and submission requirements known and recorded | — |
+| SET-T71 | 2026-11-27 | feature | open | A license chosen and added, and the earlier ethics paper cited, acknowledged or left out by the owner's decision | — |
+| SET-T72 | 2026-11-27 | feature | open | The open items at the end of Appendix D (page ranges, research-note entries, arXiv DOIs on proceedings) closed or stated | — |
+| SET-T73 | 2026-11-27 | feature | open | The generated figures appear, with their APA captions, in the exported PDF and Word copies | — |
+| SET-T74 | 2026-11-27 | feature | open | Manuscript formatted to the chosen requirements, exported, published and submitted | — |
+| SET-T75 | 2026-11-27 | chore | open | Ask the owner for the degree program or venue, committee and formatting and submission requirements (AGENTS.md open item 3) and record them in AGENTS.md and docs/RELEASE.md | — |
+| SET-T76 | 2026-11-27 | chore | open | Ask the owner to choose the license (CC BY or CC BY-SA are the usual choices), add LICENSE at the repo root, and update the README License section and AGENTS.md open item 1 | — |
+| SET-T77 | 2026-11-27 | docs | open | Ask the owner whether the earlier ethics paper this work grew from is cited or acknowledged (AGENTS.md open item 4); apply the answer in the front matter and close the open item | — |
+| SET-T78 | 2026-11-27 | docs | open | Work through the open verification items listed at the end of Appendix D (page ranges, research-note entries, the proceedings entries carrying arXiv DOIs): verify each or state it as a limitation, and record the pass in a new Appendix D section | — |
+| SET-T79 | 2026-11-27 | chore | open | Once MindAttic.Export renders Markdown images (M.EXPT-T32), re-export with scripts\export.ps1 -Publish and confirm every figure and its caption appears in the PDF and Word copies; update the AGENTS.md known gap | — |
+| SET-T80 | 2026-11-27 | docs | open | Apply the chosen formatting requirements (title page, front matter, layout, citation rules in export.json and the chapters), run scripts\export.ps1 -Publish, and check the PDF and Word copies | — |
+| SET-T81 | 2026-11-27 | chore | open | Submit the final export through the chosen program or venue and record where and when in README and Appendix D (owner sign-off) | — |
