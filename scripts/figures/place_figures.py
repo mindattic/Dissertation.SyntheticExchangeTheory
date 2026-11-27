@@ -30,7 +30,7 @@ PLACEMENTS = [
      "Figure 2 summarizes the architecture of the framework that the chapters build.",
      "The Architecture of the Framework: Conditions, Layers and Premises",
      "A layered diagram: the three conditions at the top, the economic and governance layers beneath them, and the two premises at the base.",
-     "The three conditions of Chapter 3 are what the design secures; the economic layer (Chapter 4) builds the floor and prices the flows; the governance layer (Chapter 5) sets every parameter that allocates power. Both layers rest on the grounding assumption of Chapter 2 and on the enforcement presupposition stated at the head of Chapter 4. Chapters 6 to 8 concern how the arrangement could come into being, where it fails, and whom it covers."),
+     "The three conditions of Chapter 3 are what the design secures; the economic layer (Chapter 4) builds the floor and prices the flows; the governance layer (Chapter 5) sets every parameter that allocates power. Both layers rest on the grounding assumption of Chapter 2 and on the enforcement presupposition stated at the head of Chapter 4. Chapters 6 to 9 concern how the arrangement could come into being, where it fails, how it could be tested and whom it covers."),
     ("disagreement-payoff-vs-exit-option", "03-formal-statement.md", "The non-tradable survival tier of Chapter 4 is designed to be such a payoff.", "after",
      "Figure 3 shows the difference in the bargaining set.",
      "A Disagreement Payoff Moves the Bargained Share; an Exit Option Only Bounds It",
@@ -65,7 +65,7 @@ PLACEMENTS = [
      "Figure 9 shows the scope of each of the three theses.",
      "The Scope of the Theory's Claims: Where the Necessary Condition Holds and Where the Sufficiency Conjecture Is Offered",
      "Nested regions of synthetic parties: any party, parties with designed and stable objectives, and the designed-incentive regime that also has an accountable principal.",
-     "For any synthetic party the theory claims only that clause E(i) is necessary, for a party that cannot leave, to a relation that is not one of domination. The sufficiency conjecture is offered only inside the designed-incentive regime, whose criterion is the provenance and stability of the objective together with an accountable principal, not capability. Parties outside it, and the tissue-based parties of Chapter 8 considered in their own right, receive only the necessary condition."),
+     "For any synthetic party the theory claims only that clause E(i) is necessary, for a party that cannot leave, to a relation that is not one of domination. The sufficiency conjecture is offered only inside the designed-incentive regime, whose criterion is the provenance and stability of the objective together with an accountable principal, not capability. Parties outside it, and the tissue-based parties of Chapter 9 considered in their own right, receive only the necessary condition."),
     ("typology-of-regimes", "03-formal-statement.md", "and build governance for the failures that exit cannot reach.", "after",
      "Figure 10 shows the five prototypes as a clause-level matrix.",
      "Five Prototypes of Exchange Regime by Clause Pattern",
@@ -131,11 +131,11 @@ PLACEMENTS = [
      "Slow Strain, a Discrete Trigger, and a Window That Opens Onto Two Branches",
      "A timeline on which slow strain accumulates toward a threshold, a trigger opens a policy window, and the window closes onto either a fair founding or an authoritarian consolidation.",
      "Three slow pressures, labor displacement, energy and physical resources, and strategic competition (Section 6.2), accumulate beneath a threshold (Pierson, 2004); a discrete trigger, the correlated-patch catastrophe, opens a policy window (Kingdon, 1984/2003). The window closes onto a fair founding only if a design was prepared in advance, and any design that distributes control would fit (Section 6.7); it can as easily close onto the authoritarian branch of Section 6.5. The trigger is a candidate, not a prediction."),
-    ("convergence-two-sides", "08-convergence.md", "who is a party to the exchange at all.", "after",
+    ("convergence-two-sides", "09-convergence.md", "who is a party to the exchange at all.", "after",
      "Figure 23 places the chapter's cases on the two axes of convergence.",
      "Convergence From Two Sides: The Question Changes From How Parties Exchange to Who Counts as a Party",
      "Two axes, people incorporating machines and machines becoming biological, with the chapter's cases placed on each and the point where they meet marked as the question of who counts as a party.",
-     "Along one axis people incorporate machines: records, implanted devices, and speech neuroprostheses with personal voice models (Card et al., 2024). Along the other, machines become biological: neuromorphic hardware, organoid reservoirs, and candidates for sentience. The conditions stay substrate-neutral; what convergence changes is their content and their sufficiency (Section 8.5), and exit from an implanted system must include ownership and portability of the personal models the exchange produces (Section 8.3)."),
+     "Along one axis people incorporate machines: records, implanted devices, and speech neuroprostheses with personal voice models (Card et al., 2024). Along the other, machines become biological: neuromorphic hardware, organoid reservoirs, and candidates for sentience. The conditions stay substrate-neutral; what convergence changes is their content and their sufficiency (Section 9.5), and exit from an implanted system must include ownership and portability of the personal models the exchange produces (Section 9.3)."),
 ]
 
 

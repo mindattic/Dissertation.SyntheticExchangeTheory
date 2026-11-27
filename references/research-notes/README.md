@@ -14,8 +14,9 @@ The notes refer to the **working-draft chapter numbers**, which differ from the 
 | Ch. 3 Economic Layer | Ch. 4 The Economic Layer |
 | Ch. 4 Governance Layer | Ch. 5 The Governance Layer |
 | Ch. 5 Limitations | Ch. 7 Limitations and Objections |
-| Ch. 6 Convergence Horizon | Ch. 8 The Convergence Horizon |
-| (new) | Ch. 9 Conclusion |
+| (new, 2026-11-26) | Ch. 8 A Closed-Space Experiment, with Appendix C its protocol |
+| Ch. 6 Convergence Horizon | Ch. 9 The Convergence Horizon |
+| (new) | Ch. 10 Conclusion |
 
 | File | Domain |
 |---|---|
@@ -26,6 +27,7 @@ The notes refer to the **working-draft chapter numbers**, which differ from the 
 | `04-economics-money.md` | Demurrage and Wörgl, money, basic-income evidence, compute measurement, data valuation, concentration, hardware supply |
 | `05-governance-safety.md` | Rawls, Harsanyi, public choice, Ostrom, capture, Sybil resistance, AI safety and control |
 | `06-pilot-convergence.md` | Pilot design and research ethics, intentional communities, Biosphere 2, open models, BCIs, neurorights, organoid intelligence, quantum measurement |
+| `08-closed-space-experiment.md` | Sources added for the closed-space experiment (Ch. 8) and its protocol (Appendix C): experimental economics, cluster trials, pre-registration, equivalence testing, missing data, research ethics, machine unlearning, replication |
 | `07-self-verified.md` | Sources verified directly during drafting (bargaining theory, inalienability, Hume, Federalist 51, crisis and extremism) |
 
-The consolidated verification status of every cited work is in `chapters/13-appendix-c-verification-ledger.md`. The pilot-design sources in `06-pilot-convergence.md` are no longer cited (see Appendix C.6); the notes are kept for the archived chapter.
+The consolidated verification status of every cited work is in `chapters/15-appendix-d-verification-ledger.md`. The pilot-design sources in `06-pilot-convergence.md` are no longer cited (see Appendix D.6); the notes are kept for the archived chapter.

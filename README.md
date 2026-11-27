@@ -3,7 +3,7 @@
 *Consent-Based Compute Economics and Blind-Convention Governance*
 
 **Author:** MindAttic. Developed as a human–AI collaborative project; see the Statement on Authorship and Method in the front matter.
-**Status:** Complete theoretical dissertation manuscript (November 2026). About 57,000 words of body text across nine chapters (about 75,000 with the front matter and three appendices; the reference list, about 7,000 more, is not counted), with 248 references whose verification level is recorded in Appendix C. The closed agrarian pilot that earlier drafts specified was removed on 2 November 2026 to keep the work entirely theoretical; the dissertation now states what an empirical test would require and leaves its design to future work. (Word counts: whitespace-separated words in the committed `chapters/*.md`, with LaTeX math, code blocks, comments and link targets removed; body is chapters 01 to 09, the total adds front matter and Appendices A to C, and neither includes `10-references.md`. Counted 5 November 2026.)
+**Status:** Complete theoretical dissertation manuscript (November 2026). About 57,000 words of body text across nine chapters (about 75,000 with the front matter and three appendices; the reference list, about 7,000 more, is not counted), with 255 references whose verification level is recorded in Appendix D. The closed agrarian pilot that earlier drafts specified was removed on 2 November 2026 to keep the work entirely theoretical; the dissertation now states what an empirical test would require and leaves its design to future work. (Word counts: whitespace-separated words in the committed `chapters/*.md`, with LaTeX math, code blocks, comments and link targets removed; body is chapters 01 to 09, the total adds front matter and Appendices A to D, and neither includes `10-references.md`. Counted 5 November 2026.)
 
 ## Thesis in one paragraph
 
@@ -26,12 +26,14 @@ The line between a good and a bad future with **synthetic intelligence** (the di
 | `05-governance-layer.md` | 5. The Governance Layer: The Blind Convention |
 | `06-transition.md` | 6. The Transition Problem |
 | `07-limitations.md` | 7. Limitations and Objections (including what an empirical test would require) |
-| `08-convergence.md` | 8. The Convergence Horizon |
-| `09-conclusion.md` | 9. Conclusion |
-| `10-references.md` | References (APA 7), the reference list of record |
-| `11-appendix-a-formal-model.md` | A. Formal model (bargaining, demurrage dynamics, power-dependence) |
-| `12-appendix-b-glossary.md` | B. Glossary |
-| `13-appendix-c-verification-ledger.md` | C. Source verification ledger and corrections log |
+| `08-closed-space-experiment.md` | 8. A Closed-Space Experiment |
+| `09-convergence.md` | 9. The Convergence Horizon |
+| `10-conclusion.md` | 10. Conclusion |
+| `11-references.md` | References (APA 7), the reference list of record |
+| `12-appendix-a-formal-model.md` | A. Formal model (bargaining, demurrage dynamics, power-dependence) |
+| `13-appendix-b-glossary.md` | B. Glossary |
+| `14-appendix-c-closed-space-protocol.md` | C. Pre-registration protocol for the closed-space experiment |
+| `15-appendix-d-verification-ledger.md` | D. Source verification ledger and corrections log |
 
 ## Other folders
 

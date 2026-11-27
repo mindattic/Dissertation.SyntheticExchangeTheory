@@ -1,6 +1,6 @@
 # References
 
-*Format: APA 7th edition. The verification status of each source (full text read, abstract or publisher page read, or record located) is recorded in Appendix C. Preprints and gray literature are identified as such.*
+*Format: APA 7th edition. The verification status of each source (full text read, abstract or publisher page read, or record located) is recorded in Appendix D. Preprints and gray literature are identified as such.*
 
 Abramitzky, R. (2008). The limits of equality: Insights from the Israeli kibbutz. *The Quarterly Journal of Economics, 123*(3), 1111–1159. https://doi.org/10.1162/qjec.2008.123.3.1111
 
@@ -55,6 +55,8 @@ Blau, P. M. (1964). *Exchange and power in social life*. Wiley.
 Bommasani, R., Creel, K. A., Kumar, A., Jurafsky, D., & Liang, P. (2022). Picking on the same person: Does algorithmic monoculture lead to outcome homogenization? In *Advances in Neural Information Processing Systems 35*. https://doi.org/10.48550/arXiv.2211.13972
 
 Bommasani, R., Hudson, D. A., Adeli, E., Altman, R., Arora, S., von Arx, S., Bernstein, M. S., Bohg, J., Bosselut, A., Brunskill, E., Brynjolfsson, E., Buch, S., Card, D., Castellon, R., Chatterji, N., Chen, A., Creel, K., Davis, J. Q., Demszky, D., . . . Liang, P. (2021). *On the opportunities and risks of foundation models* (arXiv:2108.07258) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2108.07258
+
+Bourtoule, L., Chandrasekaran, V., Choquette-Choo, C. A., Jia, H., Travers, A., Zhang, B., Lie, D., & Papernot, N. (2021). Machine unlearning. In *2021 IEEE Symposium on Security and Privacy* (pp. 141–159). IEEE. https://doi.org/10.1109/SP40001.2021.00019
 
 Brennan, G., & Buchanan, J. M. (1985). *The reason of rules: Constitutional political economy*. Cambridge University Press. https://doi.org/10.1017/CBO9780511895937
 
@@ -268,6 +270,8 @@ Korinek, A., & Stiglitz, J. E. (2019). Artificial intelligence and its implicati
 
 Korinek, A., & Suh, D. (2024). *Scenarios for the transition to AGI* (NBER Working Paper No. 32255). National Bureau of Economic Research. https://doi.org/10.3386/w32255
 
+Lakens, D. (2017). Equivalence tests: A practical primer for *t* tests, correlations, and meta-analyses. *Social Psychological and Personality Science, 8*(4), 355–362. https://doi.org/10.1177/1948550617697177
+
 Landauer, R. (1961). Irreversibility and heat generation in the computing process. *IBM Journal of Research and Development, 5*(3), 183–191. https://doi.org/10.1147/rd.53.0183
 
 Lanier, J. (2013). *Who owns the future?* Simon & Schuster.
@@ -279,6 +283,8 @@ Lavazza, A., & Massimini, M. (2018). Cerebral organoids: Ethical issues and cons
 Lee, H., Phatale, S., Mansoor, H., Mesnard, T., Ferret, J., Lu, K., Bishop, C., Hall, E., Carbune, V., Rastogi, A., & Prakash, S. (2024). RLAIF vs. RLHF: Scaling reinforcement learning from human feedback with AI feedback. In *Proceedings of the 41st International Conference on Machine Learning* (Vol. 235, pp. 26874–26901). PMLR.
 
 Lehdonvirta, V., Wú, B., & Hawkins, Z. (2024). Compute North vs. Compute South: The uneven possibilities of compute-based AI governance around the globe. *Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society, 7*(1), 828–838. https://doi.org/10.1609/aies.v7i1.31683
+
+Leon, A. C., Davis, L. L., & Kraemer, H. C. (2011). The role and interpretation of pilot studies in clinical research. *Journal of Psychiatric Research, 45*(5), 626–629. https://doi.org/10.1016/j.jpsychires.2010.10.008
 
 Lewis, J., & Severnini, E. (2020). Short- and long-run impacts of rural electrification: Evidence from the historical rollout of the U.S. power grid. *Journal of Development Economics, 143*, Article 102412. https://doi.org/10.1016/j.jdeveco.2019.102412
 
@@ -310,6 +316,8 @@ Mathur, A., Acar, G., Friedman, M. J., Lucherini, E., Mayer, J., Chetty, M., & N
 
 Mattson, P., Cheng, C., Diamos, G., Coleman, C., Micikevicius, P., Patterson, D., Tang, H., Wei, G.-Y., Bailis, P., Bittorf, V., Brooks, D., Chen, D., Dutta, D., Gupta, U., Hazelwood, K., Hock, A., Huang, X., Kang, D., Kanter, D., . . . Zaharia, M. (2020). MLPerf training benchmark. *Proceedings of Machine Learning and Systems, 2*. https://proceedings.mlsys.org/paper_files/paper/2020/hash/411e39b117e885341f25efb8912945f7-Abstract.html
 
+McCambridge, J., Witton, J., & Elbourne, D. R. (2014). Systematic review of the Hawthorne effect: New concepts are needed to study research participation effects. *Journal of Clinical Epidemiology, 67*(3), 267–277. https://doi.org/10.1016/j.jclinepi.2013.08.015
+
 Metzger, S. L., Littlejohn, K. T., Silva, A. B., Moses, D. A., Seaton, M. P., Wang, R., Dougherty, M. E., Liu, J. R., Wu, P., Berger, M. A., Zhuravleva, I., Tu-Chan, A., Ganguly, K., Anumanchipalli, G. K., & Chang, E. F. (2023). A high-performance neuroprosthesis for speech decoding and avatar control. *Nature, 620*(7976), 1037–1046. https://doi.org/10.1038/s41586-023-06443-4
 
 Micron Technology. (2025, December 3). *Micron announces exit from Crucial consumer business* [Press release]. https://investors.micron.com/news-releases/news-release-details/micron-announces-exit-crucial-consumer-business
@@ -328,11 +336,15 @@ Nash, J. F., Jr. (1950). The bargaining problem. *Econometrica, 18*(2), 155–16
 
 National Academies of Sciences, Engineering, and Medicine. (2021). *The emerging field of human neural organoids, transplants, and chimeras: Science, ethics, and governance*. The National Academies Press. https://doi.org/10.17226/26078
 
+National Research Council. (2010). *The prevention and treatment of missing data in clinical trials*. The National Academies Press. https://doi.org/10.17226/12955
+
 Neuralink Corp. (2024). *PRIME: An early feasibility study of a precise robotically implanted brain-computer interface for the control of external devices* (ClinicalTrials.gov Identifier NCT06429735). https://clinicaltrials.gov/study/NCT06429735
 
 Ngo, R., Chan, L., & Mindermann, S. (2024). The alignment problem from a deep learning perspective. In *The Twelfth International Conference on Learning Representations*. https://doi.org/10.48550/arXiv.2209.00626
 
 Nissenbaum, H. (2009). *Privacy in context: Technology, policy, and the integrity of social life*. Stanford University Press. https://doi.org/10.1515/9780804772891
+
+Nosek, B. A., Ebersole, C. R., DeHaven, A. C., & Mellor, D. T. (2018). The preregistration revolution. *Proceedings of the National Academy of Sciences, 115*(11), 2600–2606. https://doi.org/10.1073/pnas.1708274114
 
 OECD. (2025). *Competition in artificial intelligence infrastructure* (OECD Roundtables on Competition Policy Papers, No. 330). OECD Publishing. https://doi.org/10.1787/623d1874-en
 
@@ -487,6 +499,8 @@ Weston, D. (2024, July 20). Helping our customers through the CrowdStrike outage
 Willett, F. R., Kunz, E. M., Fan, C., Avansino, D. T., Wilson, G. H., Choi, E. Y., Kamdar, F., Glasser, M. F., Hochberg, L. R., Druckmann, S., Shenoy, K. V., & Henderson, J. M. (2023). A high-performance speech neuroprosthesis. *Nature, 620*(7976), 1031–1036. https://doi.org/10.1038/s41586-023-06377-x
 
 Wilson, D. S., Ostrom, E., & Cox, M. E. (2013). Generalizing the core design principles for the efficacy of groups. *Journal of Economic Behavior & Organization, 90*(Suppl.), S21–S32. https://doi.org/10.1016/j.jebo.2012.12.010
+
+World Medical Association. (2013). World Medical Association Declaration of Helsinki: Ethical principles for medical research involving human subjects. *JAMA, 310*(20), 2191–2194. https://doi.org/10.1001/jama.2013.281053
 
 Wu, Y., Jiang, N., Pham, H. V., Lutellier, T., Davis, J., Tan, L., Babkin, P., & Shah, S. (2023). How effective are neural networks for fixing security vulnerabilities. In *Proceedings of the 32nd ACM SIGSOFT International Symposium on Software Testing and Analysis* (pp. 1282–1294). ACM. https://doi.org/10.1145/3597926.3598135
 

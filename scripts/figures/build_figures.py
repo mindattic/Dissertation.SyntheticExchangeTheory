@@ -902,19 +902,19 @@ def fig20():
     s.text(102, 232, "a narrow system with an emergent objective does not (Section 1.2)", size=8.5, fill=DARK)
     # outside markers
     s.height = 345
-    s.note(290, "Outside the regime: emergent, unstable or concealed objectives (Scope thesis); parties beyond the reach of enforcement with dependence near zero (Section 7.6); tissue-based parties in their own right, which the definitions do not yet reach (Section 8.5). For these the framework claims only the necessary condition.", size=8, anchor="start", x=42, fill=WARN, style="normal")
+    s.note(290, "Outside the regime: emergent, unstable or concealed objectives (Scope thesis); parties beyond the reach of enforcement with dependence near zero (Section 7.6); tissue-based parties in their own right, which the definitions do not yet reach (Section 9.5). For these the framework claims only the necessary condition.", size=8, anchor="start", x=42, fill=WARN, style="normal")
     save(s, 20, "scope-of-claims")
 
 
 # ─────────────────────────────────────────────────────────────────────────────
-# Figure 21. Convergence from two sides (Chapter 8)
+# Figure 21. Convergence from two sides (Chapter 9)
 # ─────────────────────────────────────────────────────────────────────────────
-@register(21, "convergence-two-sides", "Convergence From Two Sides: The Question Changes From How Parties Exchange to Who Counts as a Party", "Section 8.5, at its opening")
+@register(21, "convergence-two-sides", "Convergence From Two Sides: The Question Changes From How Parties Exchange to Who Counts as a Party", "Section 9.5, at its opening")
 def fig21():
     s = SVG(W, 300, "Convergence from two sides",
             "Two axes meet. Along the horizontal axis people incorporate machines: records, implants, speech "
             "neuroprostheses with personal voice models. Along the vertical axis machines become biological: "
-            "neuromorphic hardware, organoid reservoirs, sentience candidates. Cases from Chapter 8 are placed on "
+            "neuromorphic hardware, organoid reservoirs, sentience candidates. Cases from Chapter 9 are placed on "
             "each axis, and the corner where they meet is marked as the point at which the theory's question "
             "changes from how parties should exchange to who counts as a party.")
     ox, oy = 90, 240
@@ -1019,8 +1019,8 @@ def fig23():
     s.text(300, 266, "enforcement presupposition: an authority able to enforce redemption, acceptance", size=8, anchor="middle", fill=DARK)
     s.text(300, 277, "of the survival tier and the capacity rule (Chapter 4, Section 7.2)", size=8, anchor="middle", fill=DARK)
     s.rect(60, 296, 480, 50, fill="#ffffff", stroke=MID, width=1.0, rx=6, dash="4 2")
-    s.text(300, 314, "Transition (Chapter 6): strain, trigger, window · Limitations (Chapter 7) · Convergence (Chapter 8)", size=8, anchor="middle", fill=DARK)
-    s.text(300, 332, "The theory is untested; Sections 7.5 and 9.3 state what a test would require.", size=8.5, anchor="middle", fill=DARK, style="italic")
+    s.text(300, 314, "Transition (Ch. 6) · Limitations (Ch. 7) · Experiment (Ch. 8, Appendix C) · Convergence (Ch. 9)", size=8, anchor="middle", fill=DARK)
+    s.text(300, 332, "The theory is untested; Chapter 8 specifies the experiment that could refute it.", size=8.5, anchor="middle", fill=DARK, style="italic")
     s.height = 360
     save(s, 23, "framework-architecture")
 

@@ -82,7 +82,7 @@ Terms are defined as they are used in this dissertation. Where a term has a wide
 
 **Synthetic.** As used in the name of the theory, substrate-neutral: it qualifies *exchange* and covers artificial systems, human beings and the hybrids that arise when the two converge. Chosen over *human–AI* and *symbiotic*. As a modifier of *intelligence*, *system* or *party*, the word designates the side of the exchange that was made rather than born (Section 1.2).
 
-**Synthetic intelligence.** The dissertation's general term for the artificial side of the exchange: any system that was made rather than born and that performs work which, done by a person, would be called intelligent. Covers present language models, narrow systems, and the biological and hybrid substrates of Chapter 8. Preferred to *artificial intelligence*, which ties the class to one kind of substrate; *AI* is retained only where it names a literature or a practice.
+**Synthetic intelligence.** The dissertation's general term for the artificial side of the exchange: any system that was made rather than born and that performs work which, done by a person, would be called intelligent. Covers present language models, narrow systems, and the biological and hybrid substrates of Chapter 9. Preferred to *artificial intelligence*, which ties the class to one kind of substrate; *AI* is retained only where it names a literature or a practice.
 
 **Unique accountable principal.** The provisional criterion of eligibility for a seat in the blind convention proposed in Chapter 5: an entity identifiable as one bearer of the obligations the convention will create. Set before the veil, revisable by the convention.
 
