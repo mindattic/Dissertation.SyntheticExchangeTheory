@@ -1,0 +1,81 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mindattic/MindAttic.Agency/main/shared/brochure/brochure.schema.json",
+  "name": "Synthetic Exchange Theory",
+  "kind": "research",
+  "tagline": "The future with AI is set by the terms of exchange.",
+  "summary": "A complete dissertation arguing that whether life with synthetic intelligence goes well depends on consent, reciprocal value and real exit, not on the character of the systems alone, and designing the institutions that would make those terms hold.",
+  "pitchTitle": "Not \"will the machines be good?\" but \"are the terms fair?\"",
+  "pitch": [
+    "Most talk about advanced AI asks whether the systems will be benevolent or rogue. **Synthetic Exchange Theory** argues that question is not enough. Drawing on the sociology of exchange, where power belongs to relations rather than to actors, it places the line between a good and a bad future in the **terms of exchange** between people and synthetic systems: consent, reciprocal value and real exit.",
+    "The three conditions are ordered, and exit comes first: nobody consents freely who cannot refuse without falling below a survival floor. Because synthetic systems keep needing information only people can supply, fair terms are partly self-enforcing, in proportion to that dependence. Where dependence weakens, the dissertation builds institutions that must hold anyway.",
+    "Those institutions are concrete. A **basic income paid in compute**, split at source into an inalienable survival tier and a tradable discretionary tier subject to demurrage. And a **blind constitutional convention**, run behind a veil of uncertainty and grounded in Ostrom's principles of commons governance.",
+    "The theory is written so that it can fail. Chapter 8 specifies a pre-registered closed-space experiment on its self-enforcing mechanism, and the manuscript says plainly that the experiment has not been run and reports no empirical result."
+  ],
+  "audience": [
+    { "title": "AI governance and policy researchers", "text": "A formal, cited framework for judging exchange regimes by their clauses, with five prototype regimes and the conditions under which each claim holds." },
+    { "title": "Economists and political theorists", "text": "Bargaining and power-dependence models of a compute dividend, demurrage on idle balances, and constitutional choice behind a veil, worked out in an appendix." },
+    { "title": "Philosophers of technology", "text": "Consent, domination and exit under dependence, plus a companion paper on free will and moral responsibility between people and synthetic intelligence." },
+    { "title": "Experimental social scientists", "text": "A pre-registration protocol and a staged study program, with a reproducible power analysis, ready to be fixed, funded and run." },
+    { "title": "Curious general readers", "text": "A popular-science article, \"What Neither Side Can Take by Force\", carries the same argument without the formal apparatus." }
+  ],
+  "featuresTitle": "What's inside",
+  "features": [
+    { "title": "A complete manuscript", "text": "Ten chapters, about 62,700 words of body text (about 84,300 with front matter and four appendices), from the introduction through the economic and governance layers to the convergence horizon." },
+    { "title": "A formal statement", "text": "Chapter 3 states the theory as numbered propositions and nine clauses; Appendix A gives the formal model behind the bargaining, demurrage and power-dependence results." },
+    { "title": "Compute as currency", "text": "A dividend defined by completing a reference workload, indexed as an equal share of global compute, with a survival share that has a binding physical minimum." },
+    { "title": "The blind convention", "text": "Founding rules set under engineered anonymity between human and synthetic participants, with Ostrom's eight design principles mapped onto the framework and the strength of each mapping stated." },
+    { "title": "A testable trigger", "text": "Chapter 6 names a concrete candidate for institutional change, correlated failure of AI-assisted security remediation across organizations that rely on the same few models, and weighs the evidence that crises can go authoritarian instead." },
+    { "title": "255 sources, every one read", "text": "APA 7 throughout. Appendix D records each source's verification level, the corrections verification forced, and the handful of open bibliographic items that no claim depends on." },
+    { "title": "23 generated figures", "text": "Every diagram and curve is produced by `scripts/figures/build_figures.py` and placed into the chapters by script, never drawn by hand." },
+    { "title": "Three companion papers", "text": "A philosophy paper for Philosophy & Technology, a paper on free will and morality, and a popular-science article, kept in agreement with the dissertation." },
+    { "title": "Honest about its limits", "text": "Chapter 7 sets out the objections and what an empirical test would require; the authorship statement records exactly how a human author and a language model divided the work." }
+  ],
+  "stepsTitle": "How the argument runs",
+  "steps": [
+    { "title": "Name the terms", "text": "Consent, reciprocal value and real exit are the three conditions, ordered with exit as the foundation of the other two." },
+    { "title": "Find the leverage", "text": "Synthetic systems depend on a continuing supply of human information, so fair terms partly enforce themselves, and weaken when that dependence is divided or fades." },
+    { "title": "Build the floor and the rules", "text": "A compute basic income protects every party's position at the table; a blind convention writes the founding rules so neither side writes them for itself." },
+    { "title": "Put it to the test", "text": "A pre-registered experiment in many small closed spaces, each with its own compute ledger, is specified to test the self-enforcing mechanism." }
+  ],
+  "quickstart": {
+    "title": "Rebuild the exports yourself",
+    "text": "The manuscript is plain Markdown. The repo's export script renders PDF, Word and Markdown through the shared MindAttic.Export library, which must be checked out beside it.",
+    "lang": "powershell",
+    "code": "git clone https://github.com/mindattic/Dissertation.SyntheticExchangeTheory.git\ncd Dissertation.SyntheticExchangeTheory\npowershell -File scripts\\export.ps1                 # every format in export.json\npowershell -File scripts\\export.ps1 -Formats pdf    # a subset"
+  },
+  "galleryTitle": "Figures from the manuscript",
+  "screenshots": [
+    { "src": "figures/fig-17-three-paths.svg", "caption": "Three paths: control in either direction is one relation with the roles exchanged; synthesis is a different relation.", "alt": "Diagram of three paths: human control, synthetic control, and synthesis" },
+    { "src": "figures/fig-02-framework-architecture.svg", "caption": "The architecture of the framework: conditions, layers and presuppositions.", "alt": "Diagram of the framework's conditions, economic and governance layers, and premises" },
+    { "src": "figures/fig-04-conditions-and-dependencies.svg", "caption": "The three conditions, their nine clauses, and the dependencies among them.", "alt": "Diagram of consent, reciprocity and exit with their nine clauses" },
+    { "src": "figures/fig-14-demurrage-dynamics.svg", "caption": "Idle balances compound under interest and converge under demurrage.", "alt": "Chart comparing idle balances under interest and under demurrage" },
+    { "src": "figures/fig-19-blind-convention.svg", "caption": "The blind convention: what is decided before the veil and what lies behind it.", "alt": "Diagram of decisions made before and behind the veil of the convention" },
+    { "src": "figures/fig-20-ostrom-principles-mapped.svg", "caption": "Ostrom's eight design principles mapped onto the framework, with the strength of each mapping.", "alt": "Table-style diagram mapping Ostrom's principles to the framework" }
+  ],
+  "stack": ["Dissertation", "Markdown", "APA 7", "Python figures", "MindAttic.Export"],
+  "ecosystem": {
+    "text": [
+      "Synthetic Exchange Theory is MindAttic's long-form research work. Its chapters are plain Markdown, its figures are generated by Python, and its PDF, Word and Markdown exports are rendered by MindAttic.Export, the same engine that renders Prose books.",
+      "The shared conventions and scripts for writing academic work in the family, including word counts and publishing exports, live in Dissertation.Tools."
+    ],
+    "related": [
+      { "name": "Dissertation.Tools", "text": "Shared scripts and conventions for academic writing" },
+      { "name": "MindAttic.Export", "text": "Renders the PDF, Word and Markdown exports" },
+      { "name": "Prose", "text": "The book engine that shares the same export pipeline" }
+    ]
+  },
+  "status": {
+    "stage": "Manuscript complete",
+    "headline": "Written in full; preparing for submission",
+    "text": [
+      "The text is complete: ten chapters, four appendices and 255 references, with nine recorded review and verification passes. The closed-space experiment is specified, not registered or run.",
+      "What remains is the owner's submission decisions (program or venue, formatting rules, license), closing or stating the open items in Appendix D, carrying the generated figures into the PDF and Word exports, and submitting."
+    ],
+    "milestone": "Synthetic Exchange Theory submitted: formatted to the chosen venue, licensed, and its final PDF, Word and Markdown exports, figures included, published."
+  },
+  "callToAction": "Read the argument",
+  "links": [
+    { "label": "Read the PDF", "url": "https://github.com/mindattic/Dissertation.SyntheticExchangeTheory/blob/main/exports/Synthetic%20Exchange%20Theory.pdf" },
+    { "label": "Read it as Markdown", "url": "https://github.com/mindattic/Dissertation.SyntheticExchangeTheory/blob/main/docs/synthetic-exchange-theory.md" }
+  ]
+}
