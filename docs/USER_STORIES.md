@@ -101,6 +101,32 @@ updated: 2026-10-13
 | SET-T76 | 2026-11-27 | chore | open | Ask the owner to choose the license (CC BY or CC BY-SA are the usual choices), add LICENSE at the repo root, and update the README License section and AGENTS.md open item 1 | — |
 | SET-T77 | 2026-11-27 | docs | open | Ask the owner whether the earlier ethics paper this work grew from is cited or acknowledged (AGENTS.md open item 4); apply the answer in the front matter and close the open item | — |
 | SET-T78 | 2026-11-27 | docs | open | Work through the open verification items listed at the end of Appendix D (page ranges, research-note entries, the proceedings entries carrying arXiv DOIs): verify each or state it as a limitation, and record the pass in a new Appendix D section | — |
-| SET-T79 | 2026-11-27 | chore | open | Once MindAttic.Export renders Markdown images (M.EXPT-T32), re-export with scripts\export.ps1 -Publish and confirm every figure and its caption appears in the PDF and Word copies; update the AGENTS.md known gap | — |
+| SET-T79 | 2026-11-27 | chore | open | Re-export with scripts\export.ps1 -Publish now that MindAttic.Export renders Markdown images (M.EXPT-T32 closed) and confirm every figure and caption appears in the PDF and Word copies (exports/*.docx carry no images today); update the AGENTS.md known gap | — |
 | SET-T80 | 2026-11-27 | docs | open | Apply the chosen formatting requirements (title page, front matter, layout, citation rules in export.json and the chapters), run scripts\export.ps1 -Publish, and check the PDF and Word copies | — |
 | SET-T81 | 2026-11-27 | chore | open | Submit the final export through the chosen program or venue and record where and when in README and Appendix D (owner sign-off) | — |
+| SET-T82 | 2026-11-27 | feature | wont-do | MS-46 check #1 (exists) fails: License chosen and added | portfolio reset: covered by the milestone's own tasks; the check passes when they are done (steward does not re-propose a declined check ticket) |
+| SET-T83 | 2026-11-29 | feature | closed | Replace the README-rendered GitHub Page with a marketing brochure (.github/brochure.json, shared Agency generator, MAT-T356) | a6f083f |
+| SET-T84 | 2026-11-29 | chore | closed | README.md becomes the standard short pointer to the repo's MindAttic docs wiki page; its full content moves to docs/overview.md, the wiki front page (MAT-T355) | — |
+| SET-T85 | 2026-11-30 | docs | closed | The dissertation text is complete: ten chapters, four appendices, 255 references, figures placed, nine review passes recorded | built: 0a39f4e, exports V35 |
+| SET-T86 | 2026-11-30 | docs | closed | Ten chapters state the theory, its formal model, the closed-space experiment and the convergence | built: 4bccf5b, 0a39f4e |
+| SET-T87 | 2026-11-30 | docs | closed | Chapters 1 to 10 and Appendices A to D drafted in full prose, about 62,700 body words | built: chapters/, README word count 2026-11-26 |
+| SET-T88 | 2026-11-30 | docs | closed | Every major idea has a generated SVG figure with an APA caption, placed in the chapters | built: SET-T32, SET-T34 |
+| SET-T89 | 2026-11-30 | docs | closed | Nine review and verification passes recorded in Appendix D | built: Appendix D |
+| SET-T90 | 2026-11-30 | docs | closed | Three companion papers drafted and kept in agreement with the dissertation | built: SET-T35, SET-T37, SET-T38 |
+| SET-T91 | 2026-11-30 | docs | closed | Philosophy & Technology paper, free-will and morality paper and popular-science article, each exported to exports/ | built: exports/ |
+| SET-T92 | 2026-11-30 | docs | closed | The empirical test is designed as a staged six-study program, separate from the dissertation | built: research/experiment-design |
+| SET-T93 | 2026-11-30 | docs | closed | Study 1 to 5 pre-registration drafts with hypotheses, failure thresholds and a reproducible power analysis | built: SET-T46, SET-T47 |
+| SET-T94 | 2026-11-30 | docs | closed | The manuscript exports through Dissertation.Tools and publishes a brochure and wiki docs | built: SET-T54, SET-T83, SET-T84 |
+| SET-T95 | 2026-11-30 | docs | closed | Shared toolkit, GitHub Pages brochure and wiki pointer | built: SET-T54, SET-T83, SET-T84 |
+| SET-T96 | 2026-11-30 | docs | open | The three companion papers agree with the submitted dissertation and are submitted to their venues | — |
+| SET-T97 | 2026-11-30 | docs | open | The companion papers match the submitted dissertation text | — |
+| SET-T98 | 2026-11-30 | docs | open | As the author, I want each companion paper re-checked against the submitted dissertation (claims, terms, numbering, citations) and re-exported, so that no paper contradicts the submitted text | — |
+| SET-T99 | 2026-11-30 | docs | open | The Right of Abstention is submitted to Philosophy & Technology | — |
+| SET-T100 | 2026-11-30 | docs | open | As the author, I want The Right of Abstention formatted to the Philosophy & Technology author guidelines and submitted, with where and when recorded in the README and Appendix D (owner sign-off) | — |
+| SET-T101 | 2026-11-30 | docs | open | What Freedom Fair Exchange Requires is submitted to a philosophy journal the owner chooses | — |
+| SET-T102 | 2026-11-30 | docs | open | As the author, I want What Freedom Fair Exchange Requires formatted to the chosen journal and submitted, with the venue chosen by the owner and where and when recorded (owner sign-off) | — |
+| SET-T103 | 2026-11-30 | docs | open | What Neither Side Can Take by Force is offered to a popular-science outlet the owner chooses | — |
+| SET-T104 | 2026-11-30 | docs | open | As the author, I want What Neither Side Can Take by Force fitted to the chosen outlet's length and style and submitted, with where and when recorded (owner sign-off) | — |
+| SET-T105 | 2026-11-30 | docs | open | Exports, README, overview and ledger current for all four documents; the owner signs off the finished set | — |
+| SET-T106 | 2026-11-30 | docs | open | As the owner, I want all four documents re-exported with figures, the docs and word counts current and the submission record complete, so that the repo is finished | — |
+| SET-T107 | 2026-11-30 | docs | open | Ask the owner to approve or change the seven decisions the 2026-10-08 pass resolved in the text (AGENTS.md 'Decisions made in the 2026-10-08 dissertation pass': chapter order, strong blindness, two-layer credentials, transitional containment, grounding assumption, capacity rules, capture answers); apply any change and record the approval in AGENTS.md and Appendix D | — |
