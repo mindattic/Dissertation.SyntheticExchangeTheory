@@ -89,12 +89,12 @@ updated: 2026-10-13
 | SET-T64 | 2026-11-24 | fix | wont-do | Hunt the whole repo for real bugs with no time limit and fix every confirmed one | portfolio reset: open-ended bughunt, out of scope |
 | SET-T65 | 2026-11-26 | fix | closed | Figure 3 left panel: u_h* label sits at x=4 but the Nash payoff is 5 (d=(2,2), V=10) | 6e1c618e2abb26ca2b0e7f8e58a30593d3e7a46a |
 | SET-T66 | 2026-11-26 | fix | closed | Figures 11 and 12 appear out of order in Chapter 4: Figure 12 (share vs fixed quantity) is mentioned and placed in Section 4.2 before Figure 11 (capacity, unit, claim); APA numbers figures in order of first mention, so swap their numbers in the captions, mentions, List of Figures, figure file names, figures/FIGURES.md and scripts/figures (leave historical Appendix C ledger wording as written) | 78ca854 |
-| SET-T67 | 2026-11-27 | feature | open | The owner settles the program or venue, its formatting rules, the license and whether the earlier ethics paper is cited | — |
-| SET-T68 | 2026-11-27 | feature | open | The open Appendix D verification items are closed or stated as limitations, and the generated figures reach the PDF and Word exports | — |
-| SET-T69 | 2026-11-27 | feature | open | Manuscript formatted to the chosen rules, exported, published to exports/ and Pages, and submitted | — |
+| SET-T67 | 2026-11-27 | feature | open | The owner's submission decisions are made: venue and its rules, license, acknowledgements, the earlier ethics paper and the text decisions | — |
+| SET-T68 | 2026-11-27 | feature | open | Every claim is verified and the exported manuscript carries its figures | — |
+| SET-T69 | 2026-11-27 | feature | open | The manuscript is submitted to the chosen venue in its required format | — |
 | SET-T70 | 2026-11-27 | feature | open | Degree program or venue, committee and formatting and submission requirements known and recorded | — |
 | SET-T71 | 2026-11-27 | feature | open | A license chosen and added, and the earlier ethics paper cited, acknowledged or left out by the owner's decision | — |
-| SET-T72 | 2026-11-27 | feature | open | The open items at the end of Appendix D (page ranges, research-note entries, arXiv DOIs on proceedings) closed or stated | — |
+| SET-T72 | 2026-11-27 | feature | open | Every open verification item in Appendix D is closed | — |
 | SET-T73 | 2026-11-27 | feature | open | The generated figures appear, with their APA captions, in the exported PDF and Word copies | — |
 | SET-T74 | 2026-11-27 | feature | open | Manuscript formatted to the chosen requirements, exported, published and submitted | — |
 | SET-T75 | 2026-11-27 | chore | open | Ask the owner for the degree program or venue, committee and formatting and submission requirements (AGENTS.md open item 3) and record them in AGENTS.md and docs/RELEASE.md | — |
@@ -118,7 +118,7 @@ updated: 2026-10-13
 | SET-T93 | 2026-11-30 | docs | closed | Study 1 to 5 pre-registration drafts with hypotheses, failure thresholds and a reproducible power analysis | built: SET-T46, SET-T47 |
 | SET-T94 | 2026-11-30 | docs | closed | The manuscript exports through Dissertation.Tools and publishes a brochure and wiki docs | built: SET-T54, SET-T83, SET-T84 |
 | SET-T95 | 2026-11-30 | docs | closed | Shared toolkit, GitHub Pages brochure and wiki pointer | built: SET-T54, SET-T83, SET-T84 |
-| SET-T96 | 2026-11-30 | docs | open | The three companion papers agree with the submitted dissertation and are submitted to their venues | — |
+| SET-T96 | 2026-11-30 | docs | open | The companion papers are aligned with the dissertation and placed: Philosophy & Technology, the free-will paper and a popular-science article | — |
 | SET-T97 | 2026-11-30 | docs | open | The companion papers match the submitted dissertation text | — |
 | SET-T98 | 2026-11-30 | docs | open | As the author, I want each companion paper re-checked against the submitted dissertation (claims, terms, numbering, citations) and re-exported, so that no paper contradicts the submitted text | — |
 | SET-T99 | 2026-11-30 | docs | open | The Right of Abstention is submitted to Philosophy & Technology | — |
@@ -130,3 +130,4 @@ updated: 2026-10-13
 | SET-T105 | 2026-11-30 | docs | open | Exports, README, overview and ledger current for all four documents; the owner signs off the finished set | — |
 | SET-T106 | 2026-11-30 | docs | open | As the owner, I want all four documents re-exported with figures, the docs and word counts current and the submission record complete, so that the repo is finished | — |
 | SET-T107 | 2026-11-30 | docs | open | Ask the owner to approve or change the seven decisions the 2026-10-08 pass resolved in the text (AGENTS.md 'Decisions made in the 2026-10-08 dissertation pass': chapter order, strong blindness, two-layer credentials, transitional containment, grounding assumption, capacity rules, capture answers); apply any change and record the approval in AGENTS.md and Appendix D | — |
+| SET-T108 | 2026-11-30 | docs | closed | Re-export the manuscript (V36, 91,190 words) to exports/ as PDF, Word and Markdown so the owner reads the current text; owner request 2026-11-30 (MAT-T462) | c655cfe |
