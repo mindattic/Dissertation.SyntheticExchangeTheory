@@ -11,7 +11,7 @@ Outcomes between humans and synthetic systems depend on the terms of exchange (c
 ## Decisions Ryan made earlier (do not relitigate without asking)
 
 - **Name:** Synthetic Exchange Theory. "Synthetic" is substrate-neutral. Old working title: "Symthetic Ethics".
-- **Full title (owner, 2026-12-01, SET-T109):** "Synthetic Exchange Theory: A Framework of Consent, Reciprocity and Exit for a Fair Exchange Between Humanity and Synthetic Intelligence", with no separate hook line. The former subtitle "Consent-Based Compute Economics and Blind-Convention Governance" is an alias only. Coined terms defined in the glossary: exit first, the terms test, compute dividend (synonym: basic income paid in compute). The drafts under `submissions/` keep their own titles.
+- **Full title (owner, 2026-12-01, SET-T109):** "Synthetic Exchange Theory: A Framework of Consent, Reciprocity and Exit for Fair Exchange Between Humanity and Synthetic Intelligence", with no separate hook line. The former subtitle "Consent-Based Compute Economics and Blind-Convention Governance" is an alias only. Coined terms defined in the glossary: exit first, the terms test, compute dividend (synonym: basic income paid in compute). The drafts under `submissions/` keep their own titles.
 - **Currency unit:** compute. "Quantum dollar" and "shannon" were rejected.
 - **Allocation:** equal per person, indexed as a percentage of global compute.
 - **Two tiers:** split by percentage at the source. The survival tier is non-tradable and non-borrowable; the discretionary tier is tradable.
