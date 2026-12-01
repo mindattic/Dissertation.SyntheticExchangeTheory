@@ -1,7 +1,7 @@
 {
   // MindAttic.Export bundle definition for the dissertation.
   // Run: scripts\export.ps1   (or: mindattic-export --config export.json)
-  "title": "Synthetic Exchange Theory: A Framework of Consent, Reciprocity and Exit for Fair Dealing Between People and Synthetic Intelligence",
+  "title": "Synthetic Exchange Theory: A Framework of Consent, Reciprocity and Exit for a Fair Exchange Between Humanity and Synthetic Intelligence",
   "author": "MindAttic",
   "description": "A dissertation arguing that the line between a good and a bad future with synthetic intelligence, from today's language models to a possible superintelligence, is drawn by the terms of exchange between people and synthetic systems (consent, reciprocal value and real exit) and cannot be drawn by the character of the systems alone. Its foreword states the choice plainly: control in either direction ends in domination, and only a mutually beneficial synthesis endures. It develops a compute-denominated basic income with an inalienable survival tier and demurrage, a blind constitutional convention grounded in commons governance, and a concrete transition scenario. It specifies, without running it, a pre-registered closed-space experiment on its self-enforcing mechanism: many small closed compute economies randomly assigned to a treatment in which the operator depends on consented contributions or to controls without that dependence.",
   "keywords": [
