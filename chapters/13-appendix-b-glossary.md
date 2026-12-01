@@ -8,6 +8,8 @@ Terms are defined as they are used in this dissertation. Where a term has a wide
 
 **Compute (unit).** The currency unit proposed in Chapter 4: the completion of one standard quantity of a reference workload to a specified quality, the workload being fixed by the convention. The name deliberately avoids reference to any substrate. Distinguished from *compute* in its ordinary sense, meaning processing capacity in general.
 
+**Compute dividend.** The basic income paid in compute proposed in Chapter 4 (the earlier phrase, kept as a synonym): each person is credited, each period, with an equal share of the period's measured compute capacity as claims denominated in the compute unit (Section 4.4), split at the source into the survival tier and the discretionary tier (Section 4.5).
+
 **Consent.** The condition that a party has access to an accurate account of the flows the exchange involves, including their informational shadows, in a form it can understand; can refuse the exchange, entering no other in its place, without falling below its floor; and can revoke its participation at a cost bounded by the value of what it has already received (Condition C, Chapter 3). The second clause is where consent depends on exit, and it requires a disagreement payoff at the floor, not merely an alternative provider.
 
 **Convergent remediation.** The process, described in Chapter 6, by which many organizations remediate the same class of flaw in code they maintain themselves using fixes proposed and checked by the same small set of foundation models and deployed without independent testing, so that the diversity of their fixes falls while the number of systems that depend on them does not.
@@ -29,6 +31,8 @@ Terms are defined as they are used in this dissertation. Where a term has a wide
 **Enclosure (regime).** An exchange regime in which exit, consent and reciprocity have all failed, so that the person has become infrastructure for the system rather than a party to an exchange with it. The dystopian scenario of Chapter 1.
 
 **Exchange.** A pair of opposing flows between parties, each given because the other is received. Distinguished from a gift and from a taking by its conditionality (Chapter 3).
+
+**Exit first.** Short name for the priority that Proposition 3 of Chapter 3 gives to exit among the three conditions: exit is prior to consent and reciprocal value because its failures cannot be corrected from inside the exchange, so the economic layer is designed around a guaranteed floor before better pricing of data. The ordering is partial; consent and reciprocity are not ordered with respect to each other.
 
 **Exit option.** A party's best alternative exchange if the current one ends.
 
@@ -83,6 +87,8 @@ Terms are defined as they are used in this dissertation. Where a term has a wide
 **Synthetic.** As used in the name of the theory, substrate-neutral: it qualifies *exchange* and covers artificial systems, human beings and the hybrids that arise when the two converge. Chosen over *human–AI* and *symbiotic*. As a modifier of *intelligence*, *system* or *party*, the word designates the side of the exchange that was made rather than born (Section 1.2).
 
 **Synthetic intelligence.** The dissertation's general term for the artificial side of the exchange: any system that was made rather than born and that performs work which, done by a person, would be called intelligent. Covers present language models, narrow systems, and the biological and hybrid substrates of Chapter 9. Preferred to *artificial intelligence*, which ties the class to one kind of substrate; *AI* is retained only where it names a literature or a practice.
+
+**Terms test.** Short name for the theory's central claim: whether a future with synthetic intelligence is good or bad is judged by the terms of exchange between people and synthetic systems (consent, reciprocal value and real exit), and cannot be judged by the character of the systems alone (Chapters 1 and 3).
 
 **Unique accountable principal.** The provisional criterion of eligibility for a seat in the blind convention proposed in Chapter 5: an entity identifiable as one bearer of the obligations the convention will create. Set before the veil, revisable by the convention.
 

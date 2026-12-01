@@ -1,6 +1,10 @@
 <!-- mindattic:readme-pointer v1 | Generated from MindAttic.Agency/shared/readme-pointer (MAT-T355). The documentation lives on the MindAttic wiki; this repo's former README is docs/overview.md, which the wiki uses as its front page. Edit docs/, not this file. -->
 # Dissertation.SyntheticExchangeTheory
 
+**Title:** *Synthetic Exchange Theory: A Framework of Consent, Reciprocity and Exit for Fair Dealing Between People and Synthetic Intelligence*
+
+**Also known as:** *Synthetic Exchange Theory* and *Synthetic Exchange Theory: Consent-Based Compute Economics and Blind-Convention Governance*, the working title until 1 December 2026 (SET-T109). The repo keeps the name `Dissertation.SyntheticExchangeTheory`, and the exports keep the short name `exports/Synthetic Exchange Theory.*`.
+
 A complete dissertation on AI governance: the line between a good and a bad future with AI is drawn by the terms of exchange between people and synthetic systems (consent, reciprocal value and real exit), and fair terms hold only under blind-convention governance. About 48,000 words across ten chapters.
 
 ## [Read the documentation &rarr;](https://mindattic.com/wiki/docs/index.php?title=Dissertation.SyntheticExchangeTheory)
