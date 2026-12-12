@@ -18,7 +18,7 @@ Agarwal, A., Dahleh, M., & Sarkar, T. (2019). A marketplace for data: An algorit
 
 Agustinoy, A. (2026, July 28). *Digital Omnibus on AI: Key changes to the AI Act*. Cuatrecasas. https://www.cuatrecasas.com/en/spain/intellectual-property/art/key-aspects-ai-omnibus-regulation
 
-Alemohammad, S., Casco-Rodriguez, J., Luzi, L., Humayun, A. I., Babaei, H., LeJeune, D., Siahkoohi, A., & Baraniuk, R. G. (2024). Self-consuming generative models go MAD. In *Proceedings of the Twelfth International Conference on Learning Representations*. https://doi.org/10.48550/arXiv.2307.01850
+Alemohammad, S., Casco-Rodriguez, J., Luzi, L., Humayun, A. I., Babaei, H., LeJeune, D., Siahkoohi, A., & Baraniuk, R. G. (2024). Self-consuming generative models go MAD. In *Proceedings of the Twelfth International Conference on Learning Representations*.
 
 Amodei, D., Olah, C., Steinhardt, J., Christiano, P., Schulman, J., & Mané, D. (2016). *Concrete problems in AI safety* (arXiv:1606.06565) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.1606.06565
 
@@ -52,7 +52,7 @@ Birman, K. P., & Schneider, F. B. (2009). The monoculture risk put into context.
 
 Blau, P. M. (1964). *Exchange and power in social life*. Wiley.
 
-Bommasani, R., Creel, K. A., Kumar, A., Jurafsky, D., & Liang, P. (2022). Picking on the same person: Does algorithmic monoculture lead to outcome homogenization? In *Advances in Neural Information Processing Systems 35*. https://doi.org/10.48550/arXiv.2211.13972
+Bommasani, R., Creel, K. A., Kumar, A., Jurafsky, D., & Liang, P. (2022). Picking on the same person: Does algorithmic monoculture lead to outcome homogenization? In *Advances in Neural Information Processing Systems 35*. https://doi.org/10.52202/068431-0265
 
 Bommasani, R., Hudson, D. A., Adeli, E., Altman, R., Arora, S., von Arx, S., Bernstein, M. S., Bohg, J., Bosselut, A., Brunskill, E., Brynjolfsson, E., Buch, S., Card, D., Castellon, R., Chatterji, N., Chen, A., Creel, K., Davis, J. Q., Demszky, D., . . . Liang, P. (2021). *On the opportunities and risks of foundation models* (arXiv:2108.07258) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2108.07258
 
@@ -88,7 +88,7 @@ Charter of the United Nations, June 26, 1945, 1 U.N.T.S. XVI.
 
 Chavez, P., Chilukuri, V., & Scanlon, R. (2026, August 20). *Sovereign AI's second wave is coming into view* (CNAS Insights). Center for a New American Security. https://www.cnas.org/publications/cnas-insights/cnas-insights-sovereign-ais-second-wave-is-coming-into-view
 
-Christiano, P. F., Leike, J., Brown, T., Martic, M., Legg, S., & Amodei, D. (2017). Deep reinforcement learning from human preferences. In *Advances in Neural Information Processing Systems 30*. https://doi.org/10.48550/arXiv.1706.03741
+Christiano, P. F., Leike, J., Brown, T., Martic, M., Legg, S., & Amodei, D. (2017). Deep reinforcement learning from human preferences. In *Advances in Neural Information Processing Systems 30*.
 
 Clark, A., & Chalmers, D. (1998). The extended mind. *Analysis, 58*(1), 7–19. https://doi.org/10.1093/analys/58.1.7
 
@@ -112,7 +112,7 @@ de Bromhead, A., Eichengreen, B., & O'Rourke, K. H. (2013). Political extremism 
 
 Delacroix, S., & Lawrence, N. D. (2019). Bottom-up data trusts: Disturbing the "one size fits all" approach to data governance. *International Data Privacy Law, 9*(4), 236–252. https://doi.org/10.1093/idpl/ipz014
 
-Dohmatob, E., Feng, Y., Subramonian, A., & Kempe, J. (2025). Strong model collapse. In *Proceedings of the Thirteenth International Conference on Learning Representations*. https://doi.org/10.48550/arXiv.2410.04840
+Dohmatob, E., Feng, Y., Subramonian, A., & Kempe, J. (2025). Strong model collapse. In *Proceedings of the Thirteenth International Conference on Learning Representations*.
 
 Douceur, J. R. (2002). The Sybil attack. In P. Druschel, F. Kaashoek, & A. Rowstron (Eds.), *Peer-to-peer systems: First International Workshop, IPTPS 2002* (Lecture Notes in Computer Science, Vol. 2429, pp. 251–260). Springer. https://doi.org/10.1007/3-540-45748-8_24
 
@@ -166,7 +166,7 @@ Geer, D., Bace, R., Gutmann, P., Metzger, P., Pfleeger, C. P., Quarterman, J. S.
 
 Gelleri, C. (2009). Chiemgauer Regiomoney: Theory and practice of a local currency. *International Journal of Community Currency Research, 13*, 61–75. https://doi.org/10.15133/j.ijccr.2009.006
 
-Gerstgrasser, M., Schaeffer, R., Dey, A., Rafailov, R., Korbak, T., Sleight, H., Agrawal, R., Hughes, J., Pai, D. B., Gromov, A., Roberts, D., Yang, D., Donoho, D. L., & Koyejo, S. (2024). Is model collapse inevitable? Breaking the curse of recursion by accumulating real and synthetic data. In *Proceedings of the First Conference on Language Modeling*. https://doi.org/10.48550/arXiv.2404.01413
+Gerstgrasser, M., Schaeffer, R., Dey, A., Rafailov, R., Korbak, T., Sleight, H., Agrawal, R., Hughes, J., Pai, D. B., Gromov, A., Roberts, D., Yang, D., Donoho, D. L., & Koyejo, S. (2024). Is model collapse inevitable? Breaking the curse of recursion by accumulating real and synthetic data. In *Proceedings of the First Conference on Language Modeling*.
 
 Gesell, S. (1958). *The natural economic order* (P. Pye, Trans.; Rev. ed.). Peter Owen. (Original work published 1916)
 
@@ -182,7 +182,7 @@ Greenblatt, R., Shlegeris, B., Sachan, K., & Roger, F. (2024). AI control: Impro
 
 Guo, D., Yang, D., Zhang, H., Song, J., Wang, P., Zhu, Q., Xu, R., Zhang, R., Ma, S., Bi, X., Zhang, X., Yu, X., Wu, Y., Wu, Z. F., Gou, Z., Shao, Z., Li, Z., Gao, Z., Liu, A., . . . Zhang, Z. (2025). DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning. *Nature, 645*(8081), 633–638. https://doi.org/10.1038/s41586-025-09422-z
 
-Guo, Y., Shang, G., Vazirgiannis, M., & Clavel, C. (2024). The curious decline of linguistic diversity: Training language models on synthetic text. In *Findings of the Association for Computational Linguistics: NAACL 2024*. https://doi.org/10.48550/arXiv.2311.09807
+Guo, Y., Shang, G., Vazirgiannis, M., & Clavel, C. (2024). The curious decline of linguistic diversity: Training language models on synthetic text. In *Findings of the Association for Computational Linguistics: NAACL 2024* (pp. 3589–3604). Association for Computational Linguistics. https://doi.org/10.18653/v1/2024.findings-naacl.228
 
 Ha, D., & Schmidhuber, J. (2018). Recurrent world models facilitate policy evolution. In S. Bengio, H. Wallach, H. Larochelle, K. Grauman, N. Cesa-Bianchi, & R. Garnett (Eds.), *Advances in Neural Information Processing Systems 31*. Curran Associates. https://proceedings.neurips.cc/paper/2018/hash/2de5d16682c3c35007e4e92982f1a2ba-Abstract.html
 
@@ -220,7 +220,7 @@ Hirschman, A. O. (1970). *Exit, voice, and loyalty: Responses to decline in firm
 
 Hobbhahn, M., Heim, L., & Aydos, G. (2023, November 9). *Trends in machine learning hardware*. Epoch AI. https://epoch.ai/blog/trends-in-machine-learning-hardware
 
-Hoffmann, J., Borgeaud, S., Mensch, A., Buchatskaya, E., Cai, T., Rutherford, E., de Las Casas, D., Hendricks, L. A., Welbl, J., Clark, A., Hennigan, T., Noland, E., Millican, K., van den Driessche, G., Damoc, B., Guy, A., Osindero, S., Simonyan, K., Elsen, E., . . . Sifre, L. (2022). An empirical analysis of compute-optimal large language model training. In *Advances in Neural Information Processing Systems 35*. https://doi.org/10.48550/arXiv.2203.15556
+Hoffmann, J., Borgeaud, S., Mensch, A., Buchatskaya, E., Cai, T., Rutherford, E., de Las Casas, D., Hendricks, L. A., Welbl, J., Clark, A., Hennigan, T., Noland, E., Millican, K., van den Driessche, G., Damoc, B., Guy, A., Osindero, S., Simonyan, K., Elsen, E., . . . Sifre, L. (2022). An empirical analysis of compute-optimal large language model training. In *Advances in Neural Information Processing Systems 35*.
 
 Homans, G. C. (1958). Social behavior as exchange. *American Journal of Sociology, 63*(6), 597–606. https://doi.org/10.1086/222355
 
@@ -340,7 +340,7 @@ National Research Council. (2010). *The prevention and treatment of missing data
 
 Neuralink Corp. (2024). *PRIME: An early feasibility study of a precise robotically implanted brain-computer interface for the control of external devices* (ClinicalTrials.gov Identifier NCT06429735). https://clinicaltrials.gov/study/NCT06429735
 
-Ngo, R., Chan, L., & Mindermann, S. (2024). The alignment problem from a deep learning perspective. In *The Twelfth International Conference on Learning Representations*. https://doi.org/10.48550/arXiv.2209.00626
+Ngo, R., Chan, L., & Mindermann, S. (2024). The alignment problem from a deep learning perspective. In *The Twelfth International Conference on Learning Representations*.
 
 Nissenbaum, H. (2009). *Privacy in context: Technology, policy, and the integrity of social life*. Stanford University Press. https://doi.org/10.1515/9780804772891
 
@@ -360,7 +360,7 @@ Ostrom, V., Tiebout, C. M., & Warren, R. (1961). The organization of government 
 
 Ottacher, G. (2007). *Der Welt ein Zeichen geben: Das Freigeldexperiment von Wörgl/Tirol 1932/33*. Gauke, Verlag für Sozialökonomie. https://www.silvio-gesell.de/files/luxe/img/Download-Dateien/Ottacher.W%C3%B6rgl.1932-33.korr24.pdf
 
-Ouyang, L., Wu, J., Jiang, X., Almeida, D., Wainwright, C., Mishkin, P., Zhang, C., Agarwal, S., Slama, K., Ray, A., Schulman, J., Hilton, J., Kelton, F., Miller, L., Simens, M., Askell, A., Welinder, P., Christiano, P. F., Leike, J., & Lowe, R. (2022). Training language models to follow instructions with human feedback. In *Advances in Neural Information Processing Systems 35*. https://doi.org/10.48550/arXiv.2203.02155
+Ouyang, L., Wu, J., Jiang, X., Almeida, D., Wainwright, C., Mishkin, P., Zhang, C., Agarwal, S., Slama, K., Ray, A., Schulman, J., Hilton, J., Kelton, F., Miller, L., Simens, M., Askell, A., Welinder, P., Christiano, P. F., Leike, J., & Lowe, R. (2022). Training language models to follow instructions with human feedback. In *Advances in Neural Information Processing Systems 35*.
 
 Pan, F., Chen, K., & Zhang, P. (2022). Solving the sampling problem of the Sycamore quantum circuits. *Physical Review Letters, 129*(9), Article 090502. https://doi.org/10.1103/PhysRevLett.129.090502
 
@@ -386,7 +386,7 @@ Posner, E. A., & Weyl, E. G. (2018). *Radical markets: Uprooting capitalism and 
 
 Preskill, J. (2018). Quantum computing in the NISQ era and beyond. *Quantum, 2*, Article 79. https://doi.org/10.22331/q-2018-08-06-79
 
-Przymus, P., & Durieux, T. (2025). Wolves in the repository: A software engineering analysis of the XZ Utils supply chain attack. In *Proceedings of the 22nd International Conference on Mining Software Repositories*. https://doi.org/10.48550/arXiv.2504.17473
+Przymus, P., & Durieux, T. (2025). Wolves in the repository: A software engineering analysis of the XZ Utils supply chain attack. In *Proceedings of the 22nd International Conference on Mining Software Repositories*.
 
 Radin, M. J. (1987). Market-inalienability. *Harvard Law Review, 100*(8), 1849–1937. https://doi.org/10.2307/1341192
 

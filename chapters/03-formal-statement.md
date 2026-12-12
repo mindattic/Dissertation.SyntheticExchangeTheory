@@ -122,7 +122,7 @@ A second consequence concerns the division of surplus, and here the intuitive ve
 
 ![Two bargaining-set diagrams: in the additive case the frontier and the disagreement point both shift by the value of the floor; in the substitution case the frontier shifts only by the provider's saved cost.](../figures/fig-07-floor-additive-and-substitution.svg)
 
-*Note.* Drawn with V = 10, d = (2, 2), Δ = 3 and c_s = 1 under a symmetric Nash split (Appendix A.3.1). Left: the floor raises the human party's disagreement payoff and the joint value by the same Δ, so the division is unchanged and the human party is better off by exactly Δ. Right: the floor replaces goods the provider supplied at cost c_s, the surplus shrinks by Δ − c_s, the human party gains between Δ/2 and Δ, and the provider's payoff falls by at most Δ/2. The working draft's claim of a Δ/2 gain in every bargain was the substitution case misread as general.
+*Note.* Drawn with V = 10, d = (2, 2), Δ = 3 and c_s = 1 under a symmetric Nash split (Appendix A.3.1). Left: the floor raises the human party's disagreement payoff and the joint value by the same Δ, so the division is unchanged and the human party is better off by exactly Δ. Right: the floor replaces goods the provider supplied at cost c_s, the surplus shrinks by Δ − c_s, the human party gains between Δ/2 and Δ, and the provider's payoff falls by at most Δ/2. A claim of a Δ/2 gain in every bargain would take the substitution case for the general one.
 
 Three design consequences follow.
 
