@@ -143,4 +143,4 @@ updated: 2026-10-13
 | SET-T118 | 2026-12-11 | docs | open | Writing standard, full read of chapters 04-06 (economic layer, governance, transition): same checks and locator work as above, recorded in D.19 | — |
 | SET-T119 | 2026-12-11 | docs | open | Writing standard, full read of chapters 07-10 and Appendices A-C: same checks and locator work, recorded in D.19; then re-export with scripts\export.ps1 -Publish | — |
 | SET-T120 | 2026-12-11 | docs | open | Find published-version links for Christiano et al. (2017), Gerstgrasser et al. (2024), Hoffmann et al. (2022, title mismatch) and the Brookings URL for Vipra and Korinek (2023) | — |
-| SET-T121 | 2026-12-11 | docs | open | Export V3 after the first writing-standard pass and the proceedings-link fixes | — |
+| SET-T121 | 2026-12-11 | docs | closed | Export V3 after the first writing-standard pass and the proceedings-link fixes | 2e974e1 |
