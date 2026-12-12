@@ -248,6 +248,8 @@ Kagan, B. J., Kitchen, A. C., Tran, N. T., Habibollahi, F., Khajehnejad, M., Par
 
 Kapoor, S., Bommasani, R., Klyman, K., Longpre, S., Ramaswami, A., Cihon, P., Hopkins, A. K., Bankston, K., Biderman, S., Bogen, M., Chowdhury, R., Engler, A., Henderson, P., Jernite, Y., Lazar, S., Maffulli, S., Nelson, A., Pineau, J., Skowron, A., . . . Narayanan, A. (2024). Position: On the societal impact of open foundation models. In *Proceedings of the 41st International Conference on Machine Learning* (Vol. 235, pp. 23082–23104). PMLR.
 
+Karpus, J., Krüger, A., Tovar Verba, J., Bahrami, B., & Deroy, O. (2021). Algorithm exploitation: Humans are keen to exploit benevolent AI. *iScience, 24*(6), Article 102679. https://doi.org/10.1016/j.isci.2021.102679
+
 Kataoka, M., Gyngell, C., Savulescu, J., & Sawai, T. (2024). The donation of human biological material for brain organoid research: The problems of consciousness and consent. *Science and Engineering Ethics, 30*(1), Article 3. https://doi.org/10.1007/s11948-024-00471-7
 
 Kazdan, J., Schaeffer, R., Dey, A., Gerstgrasser, M., Rafailov, R., Donoho, D. L., & Koyejo, S. (2024). *Collapse or thrive? Perils and promises of synthetic data in a self-generating world* (arXiv:2410.16713) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2410.16713
@@ -345,6 +347,8 @@ Ngo, R., Chan, L., & Mindermann, S. (2024). The alignment problem from a deep le
 Nissenbaum, H. (2009). *Privacy in context: Technology, policy, and the integrity of social life*. Stanford University Press. https://doi.org/10.1515/9780804772891
 
 Nosek, B. A., Ebersole, C. R., DeHaven, A. C., & Mellor, D. T. (2018). The preregistration revolution. *Proceedings of the National Academy of Sciences, 115*(11), 2600–2606. https://doi.org/10.1073/pnas.1708274114
+
+Nouwens, M., Liccardi, I., Veale, M., Karger, D., & Kagal, L. (2020). Dark patterns after the GDPR: Scraping consent pop-ups and demonstrating their influence. In *Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems* (pp. 1–13). Association for Computing Machinery. https://doi.org/10.1145/3313831.3376321
 
 OECD. (2025). *Competition in artificial intelligence infrastructure* (OECD Roundtables on Competition Policy Papers, No. 330). OECD Publishing. https://doi.org/10.1787/623d1874-en
 
