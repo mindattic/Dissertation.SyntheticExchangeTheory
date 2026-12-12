@@ -88,7 +88,7 @@ Charter of the United Nations, June 26, 1945, 1 U.N.T.S. XVI.
 
 Chavez, P., Chilukuri, V., & Scanlon, R. (2026, August 20). *Sovereign AI's second wave is coming into view* (CNAS Insights). Center for a New American Security. https://www.cnas.org/publications/cnas-insights/cnas-insights-sovereign-ais-second-wave-is-coming-into-view
 
-Christiano, P. F., Leike, J., Brown, T., Martic, M., Legg, S., & Amodei, D. (2017). Deep reinforcement learning from human preferences. In *Advances in Neural Information Processing Systems 30* (pp. 4299–4307).
+Christiano, P. F., Leike, J., Brown, T., Martic, M., Legg, S., & Amodei, D. (2017). Deep reinforcement learning from human preferences. In *Advances in Neural Information Processing Systems 30* (pp. 4299–4307). https://proceedings.neurips.cc/paper_files/paper/2017/hash/d5e2c0adad503c91f91df240d0cd4e49-Abstract.html
 
 Clark, A., & Chalmers, D. (1998). The extended mind. *Analysis, 58*(1), 7–19. https://doi.org/10.1093/analys/58.1.7
 
@@ -166,7 +166,7 @@ Geer, D., Bace, R., Gutmann, P., Metzger, P., Pfleeger, C. P., Quarterman, J. S.
 
 Gelleri, C. (2009). Chiemgauer Regiomoney: Theory and practice of a local currency. *International Journal of Community Currency Research, 13*, 61–75. https://doi.org/10.15133/j.ijccr.2009.006
 
-Gerstgrasser, M., Schaeffer, R., Dey, A., Rafailov, R., Korbak, T., Sleight, H., Agrawal, R., Hughes, J., Pai, D. B., Gromov, A., Roberts, D., Yang, D., Donoho, D. L., & Koyejo, S. (2024). Is model collapse inevitable? Breaking the curse of recursion by accumulating real and synthetic data. In *Proceedings of the First Conference on Language Modeling*.
+Gerstgrasser, M., Schaeffer, R., Dey, A., Rafailov, R., Korbak, T., Sleight, H., Agrawal, R., Hughes, J., Pai, D. B., Gromov, A., Roberts, D., Yang, D., Donoho, D. L., & Koyejo, S. (2024). Is model collapse inevitable? Breaking the curse of recursion by accumulating real and synthetic data. In *Proceedings of the First Conference on Language Modeling*. https://openreview.net/forum?id=5B2K4LRgmz
 
 Gesell, S. (1958). *The natural economic order* (P. Pye, Trans.; Rev. ed.). Peter Owen. (Original work published 1916)
 
@@ -220,7 +220,7 @@ Hirschman, A. O. (1970). *Exit, voice, and loyalty: Responses to decline in firm
 
 Hobbhahn, M., Heim, L., & Aydos, G. (2023, November 9). *Trends in machine learning hardware*. Epoch AI. https://epoch.ai/blog/trends-in-machine-learning-hardware
 
-Hoffmann, J., Borgeaud, S., Mensch, A., Buchatskaya, E., Cai, T., Rutherford, E., de Las Casas, D., Hendricks, L. A., Welbl, J., Clark, A., Hennigan, T., Noland, E., Millican, K., van den Driessche, G., Damoc, B., Guy, A., Osindero, S., Simonyan, K., Elsen, E., . . . Sifre, L. (2022). An empirical analysis of compute-optimal large language model training. In *Advances in Neural Information Processing Systems 35*.
+Hoffmann, J., Borgeaud, S., Mensch, A., Buchatskaya, E., Cai, T., Rutherford, E., de Las Casas, D., Hendricks, L. A., Welbl, J., Clark, A., Hennigan, T., Noland, E., Millican, K., van den Driessche, G., Damoc, B., Guy, A., Osindero, S., Simonyan, K., Elsen, E., . . . Sifre, L. (2022). An empirical analysis of compute-optimal large language model training. In *Advances in Neural Information Processing Systems 35* (pp. 30016–30030). https://doi.org/10.52202/068431-2176
 
 Homans, G. C. (1958). Social behavior as exchange. *American Journal of Sociology, 63*(6), 597–606. https://doi.org/10.1086/222355
 
@@ -488,7 +488,7 @@ Vincent, N., Hecht, B., & Sen, S. (2019). "Data strikes": Evaluating the effecti
 
 Vincent, N., Li, H., Tilly, N., Chancellor, S., & Hecht, B. (2021). Data leverage: A framework for empowering the public in its relationship with technology companies. In *Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency* (pp. 215–227). ACM. https://doi.org/10.1145/3442188.3445885
 
-Vipra, J., & Korinek, A. (2023). *Market concentration implications of foundation models: The invisible hand of ChatGPT* (Center on Regulation and Markets Working Paper No. 9). Brookings Institution. https://doi.org/10.48550/arXiv.2311.01550
+Vipra, J., & Korinek, A. (2023). *Market concentration implications of foundation models: The invisible hand of ChatGPT* (Center on Regulation and Markets Working Paper). Brookings Institution. https://www.brookings.edu/articles/market-concentration-implications-of-foundation-models-the-invisible-hand-of-chatgpt/
 
 Vivalt, E., Rhodes, E., Bartik, A. W., Broockman, D. E., Krause, P., & Miller, S. (2024). *The employment effects of a guaranteed income: Experimental evidence from two U.S. states* (NBER Working Paper No. 32719; rev. August 2026). National Bureau of Economic Research. https://doi.org/10.3386/w32719
 
