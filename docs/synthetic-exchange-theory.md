@@ -1351,7 +1351,7 @@ Agarwal, A., Dahleh, M., & Sarkar, T. (2019). A marketplace for data: An algorit
 
 Agustinoy, A. (2026, July 28). *Digital Omnibus on AI: Key changes to the AI Act*. Cuatrecasas. https://www.cuatrecasas.com/en/spain/intellectual-property/art/key-aspects-ai-omnibus-regulation
 
-Alemohammad, S., Casco-Rodriguez, J., Luzi, L., Humayun, A. I., Babaei, H., LeJeune, D., Siahkoohi, A., & Baraniuk, R. G. (2024). Self-consuming generative models go MAD. In *Proceedings of the Twelfth International Conference on Learning Representations*.
+Alemohammad, S., Casco-Rodriguez, J., Luzi, L., Humayun, A. I., Babaei, H., LeJeune, D., Siahkoohi, A., & Baraniuk, R. G. (2024). Self-consuming generative models go MAD. In *Proceedings of the Twelfth International Conference on Learning Representations*. https://openreview.net/forum?id=ShjMHfmPs0
 
 Amodei, D., Olah, C., Steinhardt, J., Christiano, P., Schulman, J., & Mané, D. (2016). *Concrete problems in AI safety* (arXiv:1606.06565) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.1606.06565
 
@@ -1445,7 +1445,7 @@ de Bromhead, A., Eichengreen, B., & O'Rourke, K. H. (2013). Political extremism 
 
 Delacroix, S., & Lawrence, N. D. (2019). Bottom-up data trusts: Disturbing the "one size fits all" approach to data governance. *International Data Privacy Law, 9*(4), 236–252. https://doi.org/10.1093/idpl/ipz014
 
-Dohmatob, E., Feng, Y., Subramonian, A., & Kempe, J. (2025). Strong model collapse. In *Proceedings of the Thirteenth International Conference on Learning Representations*.
+Dohmatob, E., Feng, Y., Subramonian, A., & Kempe, J. (2025). Strong model collapse. In *Proceedings of the Thirteenth International Conference on Learning Representations*. https://openreview.net/forum?id=et5l9qPUhm
 
 Douceur, J. R. (2002). The Sybil attack. In P. Druschel, F. Kaashoek, & A. Rowstron (Eds.), *Peer-to-peer systems: First International Workshop, IPTPS 2002* (Lecture Notes in Computer Science, Vol. 2429, pp. 251–260). Springer. https://doi.org/10.1007/3-540-45748-8_24
 
@@ -1673,7 +1673,7 @@ National Research Council. (2010). *The prevention and treatment of missing data
 
 Neuralink Corp. (2024). *PRIME: An early feasibility study of a precise robotically implanted brain-computer interface for the control of external devices* (ClinicalTrials.gov Identifier NCT06429735). https://clinicaltrials.gov/study/NCT06429735
 
-Ngo, R., Chan, L., & Mindermann, S. (2024). The alignment problem from a deep learning perspective. In *The Twelfth International Conference on Learning Representations*.
+Ngo, R., Chan, L., & Mindermann, S. (2024). The alignment problem from a deep learning perspective. In *The Twelfth International Conference on Learning Representations*. https://openreview.net/forum?id=fh8EYKFKns
 
 Nissenbaum, H. (2009). *Privacy in context: Technology, policy, and the integrity of social life*. Stanford University Press. https://doi.org/10.1515/9780804772891
 
@@ -1693,7 +1693,7 @@ Ostrom, V., Tiebout, C. M., & Warren, R. (1961). The organization of government 
 
 Ottacher, G. (2007). *Der Welt ein Zeichen geben: Das Freigeldexperiment von Wörgl/Tirol 1932/33*. Gauke, Verlag für Sozialökonomie. https://www.silvio-gesell.de/files/luxe/img/Download-Dateien/Ottacher.W%C3%B6rgl.1932-33.korr24.pdf
 
-Ouyang, L., Wu, J., Jiang, X., Almeida, D., Wainwright, C., Mishkin, P., Zhang, C., Agarwal, S., Slama, K., Ray, A., Schulman, J., Hilton, J., Kelton, F., Miller, L., Simens, M., Askell, A., Welinder, P., Christiano, P. F., Leike, J., & Lowe, R. (2022). Training language models to follow instructions with human feedback. In *Advances in Neural Information Processing Systems 35*.
+Ouyang, L., Wu, J., Jiang, X., Almeida, D., Wainwright, C., Mishkin, P., Zhang, C., Agarwal, S., Slama, K., Ray, A., Schulman, J., Hilton, J., Kelton, F., Miller, L., Simens, M., Askell, A., Welinder, P., Christiano, P. F., Leike, J., & Lowe, R. (2022). Training language models to follow instructions with human feedback. In *Advances in Neural Information Processing Systems 35* (pp. 27730–27744). https://doi.org/10.52202/068431-2011
 
 Pan, F., Chen, K., & Zhang, P. (2022). Solving the sampling problem of the Sycamore quantum circuits. *Physical Review Letters, 129*(9), Article 090502. https://doi.org/10.1103/PhysRevLett.129.090502
 
@@ -1719,7 +1719,7 @@ Posner, E. A., & Weyl, E. G. (2018). *Radical markets: Uprooting capitalism and 
 
 Preskill, J. (2018). Quantum computing in the NISQ era and beyond. *Quantum, 2*, Article 79. https://doi.org/10.22331/q-2018-08-06-79
 
-Przymus, P., & Durieux, T. (2025). Wolves in the repository: A software engineering analysis of the XZ Utils supply chain attack. In *Proceedings of the 22nd International Conference on Mining Software Repositories*.
+Przymus, P., & Durieux, T. (2025). Wolves in the repository: A software engineering analysis of the XZ Utils supply chain attack. In *2025 IEEE/ACM 22nd International Conference on Mining Software Repositories (MSR)* (pp. 91–102). IEEE. https://doi.org/10.1109/MSR66628.2025.00026
 
 Radin, M. J. (1987). Market-inalienability. *Harvard Law Review, 100*(8), 1849–1937. https://doi.org/10.2307/1341192
 
@@ -2465,4 +2465,4 @@ This pass held the manuscript to a written standard of register and citation: th
 
 **Support.** The body was searched for categorical claims (certainly, clearly, proves, inevitably and similar). Most occurrences are reported positions of cited authors or statements of what the dissertation does not prove. One was restated: Section 9.2 said that the evidence shows organoid computers are "almost certainly" not conscious; it now reports the assessment's own judgment (awareness in current organoids extremely unlikely) beside the one published description to the contrary and the reason it is not accepted.
 
-**Open items.** (1) Locators: of roughly 450 parenthetical author-date citations in the chapters and Appendices A and C, fewer than fifty carry a page, section, table or figure. The research notes record no locator for most of the remainder, and this pass did not reopen the sources, so the remaining citations of specific claims are left without a locator and need one from the source before submission; citations of a work's general argument do not require one. (2) Proceedings URLs or DOIs for the eight entries whose preprint DOIs were removed, each to be confirmed against the published version. (3) Vipra and Korinek (2023) is cited as a Brookings working paper with the arXiv DOI of the same paper; the working paper's own URL should replace it once confirmed. (4) The second Homans (1958) citation in Section 2.1 (fairness judgments tracking proportionality of rewards to investments) and Manson and O'Neill (2007) in Section 3.4 need page locators. (5) No section was found thin enough to require new research in this pass, but the literature review was not compared section by section with the sibling manuscripts; that comparison remains to be made. The open items of D.10 other than the ten preprint identifiers stand.
+**Open items.** (1) Locators: of roughly 450 parenthetical author-date citations in the chapters and Appendices A and C, fewer than fifty carry a page, section, table or figure. The research notes record no locator for most of the remainder, and this pass did not reopen the sources, so the remaining citations of specific claims are left without a locator and need one from the source before submission; citations of a work's general argument do not require one. (2) Of the eight entries whose preprint DOIs were removed, five now carry a link to the published version, each confirmed by registered title and venue: Ouyang et al. (2022), https://doi.org/10.52202/068431-2011 (pp. 27730–27744); Przymus and Durieux (2025), https://doi.org/10.1109/MSR66628.2025.00026 (pp. 91–102); and the OpenReview pages of Alemohammad et al. (2024), Dohmatob et al. (2025) and Ngo et al. (2024). Three remain without a link: Christiano et al. (2017) and Gerstgrasser et al. (2024), for which no record of the published version was found, and Hoffmann et al. (2022), whose proceedings DOI is registered under the preprint's title ("Training compute-optimal large language models") rather than the title cited, so it was not adopted until the two are reconciled. (3) Vipra and Korinek (2023) is cited as a Brookings working paper with the arXiv DOI of the same paper; no registered record of the working paper itself was found, so the entry is unchanged and the working paper's own URL should replace the arXiv DOI once confirmed. (4) The second Homans (1958) citation in Section 2.1 (fairness judgments tracking proportionality of rewards to investments) and Manson and O'Neill (2007) in Section 3.4 need page locators. (5) No section was found thin enough to require new research in this pass, but the literature review was not compared section by section with the sibling manuscripts; that comparison remains to be made. The open items of D.10 other than the ten preprint identifiers stand.
