@@ -16,7 +16,7 @@
     "commons governance Ostrom"
   ],
   "sources": [ "chapters/*.md" ],
-  "outputDirectory": "D:\\Projects\\MindAttic\\ePub\\MindAttic\\SET",
+  "outputDirectory": "exports/bundles",
   "fileBaseName": "SET",
   "formats": [ "txt", "md", "docx", "pdf", "epub" ],
   "profile": "letter",
