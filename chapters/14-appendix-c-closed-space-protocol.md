@@ -1,6 +1,6 @@
 # Appendix C: Pre-Registration Protocol for the Closed-Space Experiment
 
-This appendix gives the pre-registration protocol for the experiment of Chapter 8. It is written so that every hypothesis, outcome, threshold and analysis is fixed before any data exist and deposited with a public registry, which separates the confirmatory tests from exploratory analysis and makes every later departure visible (Nosek et al., 2018).
+This appendix gives the pre-registration protocol for the experiment of Chapter 8. It is written so that every hypothesis, outcome, threshold and analysis is fixed before any data exist and deposited with a public registry, which separates the confirmatory tests from exploratory analysis and makes every later departure visible (Nosek et al., 2018, section "Preregistration Distinguishes Prediction and Postdiction" and Challenge 1).
 
 Nothing here has been registered, funded, approved by a research-ethics committee or run. Every quantity written as a bracketed name, such as [N_cells], is a setting fixed at registration from the pilot, the ethics committee's ruling, the budget or the power analysis. None is a constant of the design, none carries a default, and none is a result; Section C.13 lists them. The experiment is the last stage of the staged program described in Section 8.7, whose first study tests H1 without the system and the ledger.
 
