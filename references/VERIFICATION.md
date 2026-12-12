@@ -1,5 +1,7 @@
 # Citation verification status
 
+**Current open items (2026-12-11):** see **Appendix D, section D.19** (`chapters/15-appendix-d-verification-ledger.md`), the writing-standard pass: all 163 DOIs resolved and matched, two proceedings DOIs corrected and eight preprint DOIs removed, four locators added; open are the locators still missing from most in-text citations of specific claims, proceedings links for the eight entries, and the Vipra and Korinek working-paper link. The ledger is Appendix D (not C, as the older text below says).
+
 **Last updated:** 2026-11-02 (open-items list, from Appendix C.10); the rest of this page dates from 2026-10-08, at completion of the full dissertation manuscript.
 
 The working draft's open verification pass is complete. Every work cited in the dissertation was located in dedicated research passes, and its verification level is recorded in **Appendix C** (`chapters/13-appendix-c-verification-ledger.md`):

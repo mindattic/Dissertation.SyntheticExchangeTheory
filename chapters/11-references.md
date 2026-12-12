@@ -88,7 +88,7 @@ Charter of the United Nations, June 26, 1945, 1 U.N.T.S. XVI.
 
 Chavez, P., Chilukuri, V., & Scanlon, R. (2026, August 20). *Sovereign AI's second wave is coming into view* (CNAS Insights). Center for a New American Security. https://www.cnas.org/publications/cnas-insights/cnas-insights-sovereign-ais-second-wave-is-coming-into-view
 
-Christiano, P. F., Leike, J., Brown, T., Martic, M., Legg, S., & Amodei, D. (2017). Deep reinforcement learning from human preferences. In *Advances in Neural Information Processing Systems 30*.
+Christiano, P. F., Leike, J., Brown, T., Martic, M., Legg, S., & Amodei, D. (2017). Deep reinforcement learning from human preferences. In *Advances in Neural Information Processing Systems 30* (pp. 4299–4307).
 
 Clark, A., & Chalmers, D. (1998). The extended mind. *Analysis, 58*(1), 7–19. https://doi.org/10.1093/analys/58.1.7
 
