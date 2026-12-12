@@ -322,7 +322,7 @@ Metzger, S. L., Littlejohn, K. T., Silva, A. B., Moses, D. A., Seaton, M. P., Wa
 
 Micron Technology. (2025, December 3). *Micron announces exit from Crucial consumer business* [Press release]. https://investors.micron.com/news-releases/news-release-details/micron-announces-exit-crucial-consumer-business
 
-Mierczuk, A., Michaels, S., & Hoodlet, K. (2026). *Frontier models' vulnerability patches are often F.L.A.W.E.D.: Fix-like artifacts with embedded defects: Common failure modes of LLM-generated security patches* [White paper]. Off-by-1 Labs, 1Password. https://1password.com/files/resources/frontier-models-vulnerability-patches-flawed.pdf
+Mierczuk, A., Michaels, S., & Hoodlet, K. (2026). *Frontier models' vulnerability patches are often F.L.A.W.E.D.: Fix-like artifacts with embedded defects: Common failure modes of LLM-generated security patches* (Rev. 1, October 2026) [White paper]. Off-by-1 Labs, 1Password. https://1password.com/files/resources/frontier-models-vulnerability-patches-flawed.pdf
 
 Mueller, M. L. (1997). *Universal service: Competition, interconnection, and monopoly in the making of the American telephone system*. MIT Press; AEI Press.
 
