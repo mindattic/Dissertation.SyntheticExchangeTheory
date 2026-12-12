@@ -70,7 +70,7 @@ PLACEMENTS = [
      "Figure 10 shows the five prototypes as a clause-level matrix.",
      "Five Prototypes of Exchange Regime by Clause Pattern",
      "A matrix of five regimes against nine clauses, with filled, open and half-filled cells for clauses that hold, fail or fail conditionally.",
-     "Filled cells mark clauses that hold, open cells clauses that fail, and half-filled cells clauses that fail often or where another clause fails; n/a marks a clause that cannot be assessed because R(ii) fails. The prototypes are points on a continuum rather than a partition, and the present data economy lies between the marketplace of the desperate and the company town (Section 3.9)."),
+     "Filled cells mark clauses that hold, open cells clauses that fail, and half-filled cells clauses that fail often or where another clause fails; n/a marks a clause that cannot be assessed because R(ii) fails. The prototypes are points on a continuum rather than a partition, and the hypothesis of Section 3.9 places the present data economy between the marketplace of the desperate and the company town."),
     ("capacity-unit-claim", "04-economic-layer.md", "and to the convention's ability to see credit extended off the ledger, which Chapter 7 records as a limitation.", "after",
      "Figure 12 shows the circuit from capacity to claims to redemption.",
      "Capacity, Unit and Claim: How the Compute Dividend Is Issued, Redeemed and Retired",
