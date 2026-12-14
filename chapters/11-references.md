@@ -236,6 +236,8 @@ Ienca, M., & Andorno, R. (2017). Towards new human rights in the age of neurosci
 
 Institut für Wirtschafts- und Sozialgeschichte, Wirtschaftsuniversität Wien. (n.d.). *Konstruktiver Ungehorsam* [Virtual exhibition "Freiwirtschaftliche Markierungen"]. https://www.wu.ac.at/geschichte/institut/forschung/virtuelle-ausstellung-freiwirtschaftliche-markierungen/konstruktiver-ungehorsam
 
+Ishowo-Oloko, F., Bonnefon, J.-F., Soroye, Z., Crandall, J., Rahwan, I., & Rahwan, T. (2019). Behavioural evidence for a transparency–efficiency tradeoff in human–machine cooperation. *Nature Machine Intelligence, 1*(11), 517–521. https://doi.org/10.1038/s42256-019-0113-5
+
 International Energy Agency. (2025). *Energy and AI*. https://www.iea.org/reports/energy-and-ai
 
 Jangjoo, F., di Sarra, G., Marsili, M., & Roudi, Y. (2026). Lost in retraining: Closed-loop learning and model collapse in exponential families. *Physical Review Letters, 136*(19), Article 197301. https://doi.org/10.1103/156q-3ngc
@@ -475,6 +477,8 @@ UNESCO. (2025). *Recommendation on the ethics of neurotechnology*. https://www.u
 Universal service, 47 U.S.C. § 254 (2018).
 
 U.S. National Science Foundation. (2023). *Emerging Frontiers in Research and Innovation (EFRI): Biocomputing through EnGINeering Organoid Intelligence (BEGIN OI)* (NSF 24-508).
+
+Utz, C., Degeling, M., Fahl, S., Schaub, F., & Holz, T. (2019). (Un)informed consent: Studying GDPR consent notices in the field. In *Proceedings of the 2019 ACM SIGSAC Conference on Computer and Communications Security* (pp. 973–990). Association for Computing Machinery. https://doi.org/10.1145/3319535.3354212
 
 Van Parijs, P. (2006). Basic income: A simple and powerful idea for the twenty-first century. In E. O. Wright (Ed.), *Redesigning distribution: Basic income and stakeholder grants as alternative cornerstones for a more egalitarian capitalism* (pp. 7–38). Verso. https://onlabor.org/wp-content/uploads/2016/06/Chap1.Simple_and_Powerful.pdf
 
