@@ -252,6 +252,8 @@ Kapoor, S., Bommasani, R., Klyman, K., Longpre, S., Ramaswami, A., Cihon, P., Ho
 
 Karpus, J., Krüger, A., Tovar Verba, J., Bahrami, B., & Deroy, O. (2021). Algorithm exploitation: Humans are keen to exploit benevolent AI. *iScience, 24*(6), Article 102679. https://doi.org/10.1016/j.isci.2021.102679
 
+Karpus, J., Shirai, R., Tovar Verba, J., Schulte, R., Weigert, M., Bahrami, B., Watanabe, K., & Deroy, O. (2025). Human cooperation with artificial agents varies across countries. *Scientific Reports, 15*(1), Article 10000. https://doi.org/10.1038/s41598-025-92977-8
+
 Kataoka, M., Gyngell, C., Savulescu, J., & Sawai, T. (2024). The donation of human biological material for brain organoid research: The problems of consciousness and consent. *Science and Engineering Ethics, 30*(1), Article 3. https://doi.org/10.1007/s11948-024-00471-7
 
 Kazdan, J., Schaeffer, R., Dey, A., Gerstgrasser, M., Rafailov, R., Donoho, D. L., & Koyejo, S. (2024). *Collapse or thrive? Perils and promises of synthetic data in a self-generating world* (arXiv:2410.16713) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2410.16713
