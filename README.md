@@ -1,6 +1,10 @@
 <!-- mindattic:readme-pointer v1 | Generated from MindAttic.Agency/shared/readme-pointer (MAT-T355). The documentation lives on the MindAttic wiki; this repo's former README is docs/overview.md, which the wiki uses as its front page. Edit docs/, not this file. -->
 # Dissertation.SyntheticExchangeTheory
 
+<!-- mindattic:showcase -->
+**[&#9654; Watch the tour and see screenshots on mindattic.com](https://mindattic.com/projects/dissertation-syntheticexchangetheory/)**
+<!-- /mindattic:showcase -->
+
 **Title:** *Synthetic Exchange Theory: A Framework of Consent, Reciprocity and Exit for Fair Exchange Between Humanity and Synthetic Intelligence*
 
 **Also known as:** *Synthetic Exchange Theory* and *Synthetic Exchange Theory: Consent-Based Compute Economics and Blind-Convention Governance*, the working title until 1 December 2026 (SET-T109). The repo keeps the name `Dissertation.SyntheticExchangeTheory`, and the exports keep the short name `exports/Synthetic Exchange Theory.*`.
