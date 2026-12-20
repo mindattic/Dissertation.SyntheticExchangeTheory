@@ -120,6 +120,8 @@ Douceur, J. R. (2002). The Sybil attack. In P. Druschel, F. Kaashoek, & A. Rowst
 
 Drexler, K. E. (2019). *Reframing superintelligence: Comprehensive AI services as general intelligence* (Technical Report No. 2019-1). Future of Humanity Institute, University of Oxford.
 
+Dvorak, F., Stumpf, R., Fehrler, S., & Fischbacher, U. (2025). Adverse reactions to the use of large language models in social interactions. *PNAS Nexus, 4*(4), Article pgaf112. https://doi.org/10.1093/pnasnexus/pgaf112
+
 Egger, D., Haushofer, J., Miguel, E., Niehaus, P., & Walker, M. (2022). General equilibrium effects of cash transfers: Experimental evidence from Kenya. *Econometrica, 90*(6), 2603–2643. https://doi.org/10.3982/ECTA17945
 
 Eloundou, T., Manning, S., Mishkin, P., & Rock, D. (2024). GPTs are GPTs: Labor market impact potential of LLMs. *Science, 384*(6702), 1306–1308. https://doi.org/10.1126/science.adj0998
@@ -503,6 +505,8 @@ Vincent, N., Li, H., Tilly, N., Chancellor, S., & Hecht, B. (2021). Data leverag
 Vipra, J., & Korinek, A. (2023). *Market concentration implications of foundation models: The invisible hand of ChatGPT* (Center on Regulation and Markets Working Paper). Brookings Institution. https://www.brookings.edu/articles/market-concentration-implications-of-foundation-models-the-invisible-hand-of-chatgpt/
 
 Vivalt, E., Rhodes, E., Bartik, A. W., Broockman, D. E., Krause, P., & Miller, S. (2024). *The employment effects of a guaranteed income: Experimental evidence from two U.S. states* (NBER Working Paper No. 32719; rev. August 2026). National Bureau of Economic Research. https://doi.org/10.3386/w32719
+
+von Schenk, A., Klockmann, V., & Köbis, N. (2025). Social preferences toward humans and machines: A systematic experiment on the role of machine payoffs. *Perspectives on Psychological Science, 20*(1), 165–181. https://doi.org/10.1177/17456916231194949
 
 Weidinger, L., McKee, K. R., Everett, R., Huang, S., Zhu, T. O., Chadwick, M. J., Summerfield, C., & Gabriel, I. (2023). Using the veil of ignorance to align AI systems with principles of justice. *Proceedings of the National Academy of Sciences, 120*(18), Article e2213709120. https://doi.org/10.1073/pnas.2213709120
 
