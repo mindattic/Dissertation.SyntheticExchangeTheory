@@ -110,6 +110,8 @@ Dafoe, A., Bachrach, Y., Hadfield, G., Horvitz, E., Larson, K., & Graepel, T. (2
 
 de Bromhead, A., Eichengreen, B., & O'Rourke, K. H. (2013). Political extremism in the 1920s and 1930s: Do German lessons generalize? *The Journal of Economic History, 73*(2), 371–406. https://doi.org/10.1017/S0022050713000302
 
+De Freitas, J., Oğuz-Uğuralp, Z., & Kaan-Uğuralp, A. (2025). *Emotional manipulation by AI companions* (Harvard Business School Working Paper No. 26-005; arXiv:2508.19258v3) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2508.19258
+
 Delacroix, S., & Lawrence, N. D. (2019). Bottom-up data trusts: Disturbing the "one size fits all" approach to data governance. *International Data Privacy Law, 9*(4), 236–252. https://doi.org/10.1093/idpl/ipz014
 
 De Melo, C. M., Marsella, S., & Gratch, J. (2019). Human cooperation when acting through autonomous machines. *Proceedings of the National Academy of Sciences, 116*(9), 3482–3487. https://doi.org/10.1073/pnas.1817656116
@@ -175,6 +177,8 @@ Gerstgrasser, M., Schaeffer, R., Dey, A., Rafailov, R., Korbak, T., Sleight, H.,
 Gesell, S. (1958). *The natural economic order* (P. Pye, Trans.; Rev. ed.). Peter Owen. (Original work published 1916)
 
 Ghorbani, A., & Zou, J. (2019). Data Shapley: Equitable valuation of data for machine learning. In K. Chaudhuri & R. Salakhutdinov (Eds.), *Proceedings of the 36th International Conference on Machine Learning* (Vol. 97, pp. 2242–2251). PMLR.
+
+Godazgar, T., Mutzner, N., & Yasseri, T. (2026). *The cost of being seen as AI in group bargaining* (arXiv:2611.34322) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2611.34322
 
 Godschalk, H. (2012). Does demurrage matter for complementary currencies? *International Journal of Community Currency Research, 16*(D), 58–69. https://doi.org/10.15133/j.ijccr.2012.012
 
@@ -481,6 +485,8 @@ Turing, A. M. (1950). Computing machinery and intelligence. *Mind, 59*(236), 433
 UNESCO. (2025). *Recommendation on the ethics of neurotechnology*. https://www.unesco.org/en/ethics-neurotech
 
 Universal service, 47 U.S.C. § 254 (2018).
+
+Upadhyaya, N., & Galizzi, M. M. (2023). In bot we trust? Personality traits and reciprocity in human-bot trust games. *Frontiers in Behavioral Economics, 2*, Article 1164259. https://doi.org/10.3389/frbhe.2023.1164259
 
 U.S. National Science Foundation. (2023). *Emerging Frontiers in Research and Innovation (EFRI): Biocomputing through EnGINeering Organoid Intelligence (BEGIN OI)* (NSF 24-508).
 
