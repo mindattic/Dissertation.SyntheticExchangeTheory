@@ -144,3 +144,4 @@ updated: 2026-10-13
 | SET-T119 | 2026-12-11 | docs | closed | Writing standard, full read of chapters 07-10 and Appendices A-C: same checks and locator work, recorded in D.19; then re-export with scripts\export.ps1 -Publish | 797284c |
 | SET-T120 | 2026-12-11 | docs | closed | Find published-version links for Christiano et al. (2017), Gerstgrasser et al. (2024), Hoffmann et al. (2022, title mismatch) and the Brookings URL for Vipra and Korinek (2023) | 1c18be6 |
 | SET-T121 | 2026-12-11 | docs | closed | Export V3 after the first writing-standard pass and the proceedings-link fixes | 2e974e1 |
+| SET-T122 | 2026-12-23 | fix | closed | docs/overview.md: links with code in their text still point from the repo root (docs/docs/...), so they are broken | f464476 |
