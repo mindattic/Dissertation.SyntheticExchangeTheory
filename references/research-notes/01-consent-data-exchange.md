@@ -623,3 +623,56 @@ Web pages were read through a fetch tool that returns the first part of a long p
 - Used in Section 2.6: leaving can be made costly by the party being left. Bearing on clause E(ii) stated as a hypothesis.
 
 **Considered and not cited this pass.** Chang et al. (2026, *Emotion*), Study 4: gratitude toward a labeled AI predicted trust in AI (β = 0.08) in a scripted ultimatum game; a lead for reciprocity as a felt response. Borthakur et al. (2025, *Scientific Reports*): unfair offers from a staged AI rejected more often than from a human, 142 analyzed; read in part. Mutzner et al. (2026, arXiv:2601.20487): no label effect in a public goods game with aggregate feedback; design seen in summary. Poonsiriwong et al. (2026, arXiv:2602.07193): companion relationships ended by the platform; a lead for exit imposed by the operator. Purcell et al. (2025, *iScience*): two values for the second study's sample. Imas, Lee, & Misra (2025, SSRN): abstract only. Troy et al. (2026) and Miceli-Barone et al. (2026), on bargaining by delegated agents: a company report and a simulation, leads for consent given through an agent.
+
+## Additions of 26 December 2026 (the pooled evidence on artificial partners, consent by policy, delegated refusal, and the costs and endings of companion relationships)
+
+Opened on this date: Zhou (preprint), Yan (v3), Do (v1). The rest is taken from page-numbered reading notes made between 23 and 26 December and was not opened again.
+
+**Zhou, J., Corbett, F., Byun, J., Porat, T., & van Zalk, N. (2026).** A systematic review and meta-analysis of psychological and behavioural responses in human-agent vs. human-human interactions. *Communications Psychology, 4*(1), Article 102. https://doi.org/10.1038/s44271-026-00466-z
+- **Level: Full text read of the arXiv preprint only** (https://arxiv.org/pdf/2509.21542, all 30 pages; supplement not read). The published version returned errors and was not opened. Crossref record matches. The preprint's title differs in word order; page numbers are the preprint's.
+- 162 studies included, 146 studies and 468 effects pooled (p. 4). Table 2 (p. 12), Hedges' g: prosocial behaviour −0.648 [−0.82, −0.48], k = 9; moral engagement −0.376 [−0.48, −0.27], k = 8; behavioural trust −0.020 [−0.16, 0.12], k = 18; strategic economic behaviour −0.086 [−0.18, 0.01], k = 13. Bayesian support for no difference: strong for behavioural trust, substantial for strategic behaviour (p. 6).
+- Reciprocity has no estimate of its own; it is named among the social preferences behind strategic economic behaviour (Table 1, p. 10).
+- Limits: searches February 2024 (p. 19); no generative-AI study eligible, mostly one-time interactions, mostly WEIRD samples (p. 17); not preregistered (p. 23). The interval for perceived naturalness differs between Table 2 and Figure 2; not cited.
+- Used in Section 7.1 as counter-evidence to a general discount.
+
+**Yan, T. (2026).** *Do user-authored permission policies improve protection against AI agent overreach?* (arXiv:2608.27443v3) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2608.27443
+- **Level: Full text read** (v3 of 23 December 2026, all 17 pages). DataCite record matches. The paper prints a conference DOI (IUI '27) that Crossref did not hold on this date, so the preprint is cited.
+- 113 US participants without software backgrounds: 34 approving each action, 44 automatic, 35 writing rules; one scripted simulated day, 18 actions, 7 overreaching (pp. 6, 8). Preregistered.
+- Overreach blocked 59.6%, 53.9% and 39.6% (Table 4, p. 10). Rules against approval −20.1 points [−32.1, −8.1], Holm p = .0089; rules against automatic −14.5 [−25.8, −3.2], Holm p = .0679 (pp. 9, 15).
+- 114 of 140 rules were "ask" (p. 9); 133 of 148 executed overreaching actions had been approved at runtime; "never" rules blocked 31 (p. 10). Of 56 ask-routed actions matched to an earlier "never" answer, 24 were approved (p. 15); this did not violate a rule.
+- Limits: about 11 minutes, no real consequences, conditions compared as whole designs, a rules-only top-up after randomization (first randomized sample of 94: −25.0 and −19.0, p. 15), exploratory pathway analysis, H1a and H2 not supported, no ethics board review (p. 8).
+- Used in Section 7.1 to narrow the hypothesis on consent by policy.
+
+**Niszczota, P., & Antoniou, E. (2026).** Do people apply different norms to humans and large language models acting on their behalf? Evidence from norm elicitations in two canonical economic games. *Journal of Experimental Social Psychology, 127*, Article 104991. https://doi.org/10.1016/j.jesp.2026.104991
+- **Level: Full text read** (accepted manuscript with supplement, https://arxiv.org/pdf/2601.15312, 67 pages; page numbers are the manuscript's). Crossref record matches.
+- Experiment 2, ultimatum game, US, n = 1,505, preregistered: a model refusing for a person against a person refusing, z = −0.72, p = .472 (p. 19), no equivalence test; refusing a model's offer judged more appropriate, z = 2.56, p = .011 (p. 20), only for offers of $6 to $10 and against the authors' prediction (Table 3, p. 21).
+- Limits: norms, not behavior; delegation cannot be separated from beliefs about language models (p. 14).
+- Used in Section 7.1. Experiment 1 (dictator game) not cited.
+
+**Godazgar, Mutzner, & Yasseri (2026), read further: Full text read** (v1 PDF with supplement, 42 pages).
+- Three-player deals: gap £0.117 [0.073, 0.161], not preregistered; "Agreement by every player therefore coexisted with unequal payoffs across the two labels" (p. 7).
+- Used in Section 7.1: agreement is not evidence of a fair division.
+
+**Federal Trade Commission. (2022, September).** *Bringing dark patterns to light* [Staff report].
+- **Level: Full text read** (PDF, 48 pages with endnotes; URL in the reference list).
+- Manipulated agreement "does not effectuate express informed consent" (p. 14); cancellation "at least as easy to use as the method the consumer used to buy the product or sign up for the service" (pp. 14–15).
+- Limits: staff guidance, not a rule; paid subscriptions; no conversational systems.
+- Used in Section 2.6. The extension to synthetic relationships is the dissertation's.
+
+**Xiao, Q., Feng, Z., Deng, Z., Peng, C., & Shen, H. (2026).** *The addictive intimacy of AI* (arXiv:2609.13487v2) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2609.13487
+- **Level: Full text read** (v2 PDF, 31 pages). DataCite record matches.
+- 2,782 Reddit posts, partly coded by a language model, and 16 interviews with people who had tried to leave and returned. Four barriers: constant availability, accumulated investment, persistent urges, product behavior (pp. 14–16). "recognition was not sufficient for disengagement" (p. 16). The remaining difficulty without manipulative features is the authors' conjecture (p. 21).
+- Limits: a sample selected for wanting to leave; no prevalence; quotations lightly paraphrased by the authors.
+- Used in Section 2.6; bearing on clause E(ii) stated as a hypothesis.
+
+**Do, C., Yuan, Y., Saha, K., Zhang, R., & Aledavood, T. (2026).** *Disrupted companionship* (arXiv:2609.16907) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2609.16907
+- **Level: Full text read** (v1 PDF, all 19 pages). DataCite record matches.
+- 30 platform-initiated events, February 2023 to May 2026 (p. 4); communication deficit in 20, no qualifying transition support in 22 (Table 5, p. 9). Time series for 19 events, 90 days before to 14 after, 7,096,739 submissions (p. 5).
+- Onset: anxiety odds +10.1%, stress +5.8%, suicidal expression +11.5% with an interval that crosses zero (p. 13; Table 7). No average onset change retained for loneliness or depression.
+- Without transition support, the immediate change in loneliness was larger: 0.4001 [0.0697, 0.7325] (Table 8). Communication deficit: no immediate association, but a more positive later slope for depression (Table 9).
+- Limits (pp. 15–16): observational; 19 events; binary coding; events generally required a documented negative reaction unless access was lost; expression in communities, not clinical outcomes.
+- Used in Section 2.6; bearing on clause E(iii) stated as a hypothesis. The suicidal-expression estimate is not cited because it is uncertain.
+
+**Regulation (EU) 2024/1689, arts. 5(1)(a) and 50(1): extracts only** (https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5 and /article-50, consolidated text of 27 July 2026). The Official Journal text was not opened. Article 5(1)(a) reaches techniques with "the objective, or the effect of materially distorting the behaviour of a person" and requires actual or reasonably likely significant harm. Article 113 names no separate date for Article 50(1); that the general date of 2 August 2026 applies to it is an inference and is not stated in the chapter. Used in Section 2.8.
+
+**Considered and not cited this pass.** Read only through second-hand notes not yet checked against the page: Wang et al. (2026, *National Science Review*), cooperation with fair agents close to that with humans but more broken promises; De Melo et al. (2018, *Autonomous Agents and Multi-Agent Systems*), fewer unfair offers accepted when deciding in advance; Yuan et al. (2026, arXiv:2609.15482), China's rules on ending companion services; Zhu et al. (2026, arXiv:2602.12089); Wheeler et al. (2026, arXiv:2611.09730); Kumar et al. (2026, arXiv:2610.16946). The first three are the strongest leads for Sections 7.1 and 2.6.

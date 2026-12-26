@@ -34,15 +34,18 @@ books are flagged access-restricted (lending only), and the other copies are pai
 Kanter (1972) and Severinghaus et al. (1994) were on this list until the pilot chapter and its
 protocol were removed on 2026-11-02; neither is cited now (Appendix C.6).
 
-## 2. Cited from a preprint because the published version could not be opened (2)
+## 2. Cited from a preprint because the published version could not be opened (3)
 
-The published articles are paywalled; each is now cited only for what its bioRxiv preprint,
-read in full, reports. Reading the published text would allow the removed clauses to return.
+Each is cited only for what its preprint, read in full, reports. The first two published articles
+are paywalled, and reading them would allow the removed clauses to return. The third is open
+access, but its pages returned errors on 2026-12-26; its figures should be compared with the
+preprint's.
 
 | Work | Clause removed for lack of the published text |
 |---|---|
 | Cai, H., et al. (2023). Brain organoid reservoir computing for artificial intelligence. *Nature Electronics, 6*(12), 1032–1039. https://doi.org/10.1038/s41928-023-01069-w (preprint: https://doi.org/10.1101/2023.02.28.530502) | Speech recognition and nonlinear-equation prediction (stated in the published abstract only) |
 | Robbins, A., et al. (2026). Goal-directed learning in cortical organoids. *Cell Reports, 45*(2), Article 116984. https://doi.org/10.1016/j.celrep.2026.116984 (preprint: https://doi.org/10.1101/2024.12.07.627350) | That the improvement did not persist after the 45-minute rest (stated in the published abstract only) |
+| Zhou, J., et al. (2026). A systematic review and meta-analysis of psychological and behavioural responses in human-agent vs. human-human interactions. *Communications Psychology, 4*(1), Article 102. https://doi.org/10.1038/s44271-026-00466-z (preprint: https://arxiv.org/pdf/2509.21542) | None removed; page and table numbers in Section 7.1 are the preprint's |
 
 ## 3. Removed from the dissertation because they could not be read (13)
 

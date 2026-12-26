@@ -116,6 +116,8 @@ Delacroix, S., & Lawrence, N. D. (2019). Bottom-up data trusts: Disturbing the "
 
 De Melo, C. M., Marsella, S., & Gratch, J. (2019). Human cooperation when acting through autonomous machines. *Proceedings of the National Academy of Sciences, 116*(9), 3482–3487. https://doi.org/10.1073/pnas.1817656116
 
+Do, C., Yuan, Y., Saha, K., Zhang, R., & Aledavood, T. (2026). *Disrupted companionship: A risk assessment framework and cross-platform quantitative analysis of psychosocial responses to AI companion disruptions* (arXiv:2609.16907) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2609.16907
+
 Dohmatob, E., Feng, Y., Subramonian, A., & Kempe, J. (2025). Strong model collapse. In *Proceedings of the Thirteenth International Conference on Learning Representations*. https://openreview.net/forum?id=et5l9qPUhm
 
 Douceur, J. R. (2002). The Sybil attack. In P. Druschel, F. Kaashoek, & A. Rowstron (Eds.), *Peer-to-peer systems: First International Workshop, IPTPS 2002* (Lecture Notes in Computer Science, Vol. 2429, pp. 251–260). Springer. https://doi.org/10.1007/3-540-45748-8_24
@@ -139,6 +141,8 @@ ERTICO. (2026, August 7). *Digital Omnibus on AI enters into force*. https://ert
 Faden, R. R., & Beauchamp, T. L. (with King, N. M. P.). (1986). *A history and theory of informed consent*. Oxford University Press.
 
 Farrell, J., & Klemperer, P. (2007). Coordination and lock-in: Competition with switching costs and network effects. In M. Armstrong & R. Porter (Eds.), *Handbook of industrial organization* (Vol. 3, pp. 1967–2072). Elsevier. https://doi.org/10.1016/S1573-448X(06)03031-7
+
+Federal Trade Commission. (2022, September). *Bringing dark patterns to light* [Staff report]. https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf
 
 Feng, Y., Dohmatob, E., Yang, P., Charton, F., & Kempe, J. (2024). *Beyond model collapse: Scaling up with synthesized data requires verification* (arXiv:2406.07515) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2406.07515
 
@@ -358,6 +362,8 @@ Ngo, R., Chan, L., & Mindermann, S. (2024). The alignment problem from a deep le
 
 Nissenbaum, H. (2009). *Privacy in context: Technology, policy, and the integrity of social life*. Stanford University Press. https://doi.org/10.1515/9780804772891
 
+Niszczota, P., & Antoniou, E. (2026). Do people apply different norms to humans and large language models acting on their behalf? Evidence from norm elicitations in two canonical economic games. *Journal of Experimental Social Psychology, 127*, Article 104991. https://doi.org/10.1016/j.jesp.2026.104991
+
 Nosek, B. A., Ebersole, C. R., DeHaven, A. C., & Mellor, D. T. (2018). The preregistration revolution. *Proceedings of the National Academy of Sciences, 115*(11), 2600–2606. https://doi.org/10.1073/pnas.1708274114
 
 Nouwens, M., Liccardi, I., Veale, M., Karger, D., & Kagal, L. (2020). Dark patterns after the GDPR: Scraping consent pop-ups and demonstrating their influence. In *Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems* (pp. 1–13). Association for Computing Machinery. https://doi.org/10.1145/3313831.3376321
@@ -526,9 +532,15 @@ World Medical Association. (2013). World Medical Association Declaration of Hels
 
 Wu, Y., Jiang, N., Pham, H. V., Lutellier, T., Davis, J., Tan, L., Babkin, P., & Shah, S. (2023). How effective are neural networks for fixing security vulnerabilities. In *Proceedings of the 32nd ACM SIGSOFT International Symposium on Software Testing and Analysis* (pp. 1282–1294). ACM. https://doi.org/10.1145/3597926.3598135
 
+Xiao, Q., Feng, Z., Deng, Z., Peng, C., & Shen, H. (2026). *The addictive intimacy of AI: Understanding user disengagement from AI companions and why some relationships with AI become difficult to leave* (arXiv:2609.13487v2) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2609.13487
+
+Yan, T. (2026). *Do user-authored permission policies improve protection against AI agent overreach?* (arXiv:2608.27443v3) [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2608.27443
+
 Yuste, R., Goering, S., Agüera y Arcas, B., Bi, G., Carmena, J. M., Carter, A., Fins, J. J., Friesen, P., Gallant, J., Huggins, J. E., Illes, J., Kellmeyer, P., Klein, E., Marblestone, A., Mitchell, C., Parens, E., Pham, M., Rubel, A., Sadato, N., . . . Wolpaw, J. (2017). Four ethical priorities for neurotechnologies and AI. *Nature, 551*(7679), 159–163. https://doi.org/10.1038/551159a
 
 Zhao, W., Queralta, J. P., & Westerlund, T. (2020). Sim-to-real transfer in deep reinforcement learning for robotics: A survey. In *2020 IEEE Symposium Series on Computational Intelligence* (pp. 737–744). IEEE. https://doi.org/10.1109/SSCI47803.2020.9308468
+
+Zhou, J., Corbett, F., Byun, J., Porat, T., & van Zalk, N. (2026). A systematic review and meta-analysis of psychological and behavioural responses in human-agent vs. human-human interactions. *Communications Psychology, 4*(1), Article 102. https://doi.org/10.1038/s44271-026-00466-z
 
 Zuboff, S. (2019). *The age of surveillance capitalism: The fight for a human future at the new frontier of power*. PublicAffairs.
 
